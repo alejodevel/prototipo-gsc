@@ -1,0 +1,256 @@
+{
+  "sitio": {
+    "nombre": "GSC Chile",
+    "razon": "GSC Chile Seguridad Privada",
+    "base": "https://www.gscchile.cl",
+    "telefonos": [
+      "+56 9 5014 4679",
+      "+56 9 7797 8418"
+    ],
+    "email": "info@gscchile.cl",
+    "horario": "Lunes a viernes, de 9:00 a 14:00 y de 15:00 a 18:00 h",
+    "whatsapp": "56950144679",
+    "whatsappTexto": "Hola, quisiera que me cuenten cómo pueden ayudarme.",
+    "aula": "https://aulagscchile.cl/login/index.php",
+    "plataforma": "#",
+    "facebook": "https://www.facebook.com/GSCChileSeguridad",
+    "instagram": "https://www.instagram.com/gsc_chile_seguridad_privada/",
+    "estudio": "https://volantincreativo.com"
+  },
+  "hero": [
+    {
+      "img": "ascensor",
+      "mov": "ascensor-m",
+      "alt": "Anfitriona de GSC Chile orientando a una usuaria en un recinto de salud",
+      "pos": "70% 50%",
+      "posM": "50% 50%",
+      "w": [
+        2048,
+        1280,
+        800
+      ],
+      "wm": [
+        920,
+        600
+      ]
+    },
+    {
+      "img": "orientacion",
+      "mov": "orientacion-m",
+      "alt": "Anfitrión de GSC Chile indicando una dirección a una persona en el acceso de un hospital",
+      "pos": "75% 40%",
+      "posM": "50% 40%",
+      "w": [
+        1536,
+        1024,
+        640
+      ],
+      "wm": [
+        680,
+        480
+      ]
+    }
+  ],
+  "confianza": [
+    {
+      "n": "2010",
+      "t": "Prestando servicios desde"
+    },
+    {
+      "n": "2",
+      "t": "Regiones: Arica y Parinacota y Los Lagos"
+    },
+    {
+      "n": "OS.10",
+      "t": "Personal acreditado por Carabineros de Chile"
+    },
+    {
+      "n": "SENCE",
+      "t": "Cursos con franquicia tributaria"
+    }
+  ],
+  "servicios": [
+    {
+      "slug": "guardias-de-seguridad",
+      "nombre": "Guardias de seguridad",
+      "etiqueta": "Recursos humanos",
+      "logo": "logo-gsc",
+      "resumen": "Provisión de guardias para proteger instalaciones, controlar accesos y resguardar bienes y personas.",
+      "titulo": "Guardias de seguridad en Arica y Los Lagos | GSC Chile",
+      "descripcion": "Provisión de guardias de seguridad para proteger instalaciones, controlar accesos y resguardar bienes y personas. Personal acreditado por OS.10 de Carabineros.",
+      "bajada": "Recursos humanos para la protección de instalaciones, el control de acceso y el resguardo de bienes y personas.",
+      "parrafos": [
+        "GSC Chile entrega este servicio mediante la provisión de recursos humanos, guardias de seguridad, para la protección de instalaciones, el control de acceso y el resguardo de bienes y de las personas que se encuentran en su interior.",
+        "El personal cuenta con acreditación del organismo fiscalizador OS.10 de Carabineros de Chile y de la Gobernación Marítima, además de las competencias acordes a las características técnicas y geográficas de la instalación a proteger.",
+        "Su trabajo se ajusta a la misión encomendada, plasmada en una «Directiva de Funcionamiento» autorizada previamente por el organismo fiscalizador en materias de seguridad privada. El personal mantiene sus acreditaciones y seguros al día."
+      ],
+      "puntos": [
+        {
+          "t": "Protección de instalaciones",
+          "d": "Resguardo de recintos según sus características técnicas y geográficas."
+        },
+        {
+          "t": "Control de acceso",
+          "d": "Registro y control de ingreso de personas y vehículos."
+        },
+        {
+          "t": "Bienes y personas",
+          "d": "Resguardo de los bienes y de quienes se encuentran en el interior."
+        },
+        {
+          "t": "Personal acreditado",
+          "d": "Acreditaciones y seguros al día, con respaldo de OS.10 y Gobernación Marítima."
+        }
+      ]
+    },
+    {
+      "slug": "capacitacion-otec",
+      "nombre": "Capacitación OTEC",
+      "etiqueta": "Capacitación",
+      "logo": "logo-capacitacion",
+      "resumen": "Formación y perfeccionamiento para vigilantes, guardias, porteros, nocheros y rondines. Franquicia tributaria y códigos SENCE.",
+      "titulo": "Capacitación OTEC para guardias y vigilantes | GSC Chile",
+      "descripcion": "OTEC de GSC Chile: cursos para vigilantes privados, guardias, porteros, nocheros y rondines. Franquicia tributaria y códigos SENCE.",
+      "bajada": "Formación y perfeccionamiento para quienes trabajan, o quieren trabajar, en el sistema de seguridad privada.",
+      "parrafos": [
+        "En su calidad de OTEC, GSC Chile Capacitación presta servicios de capacitación y perfeccionamiento para vigilantes privados, guardias de seguridad, porteros, nocheros, rondines y otros de similar carácter, ajustados a la normativa legal vigente que regula la función.",
+        "Los cursos están enfocados en personas interesadas en incorporarse al sistema de seguridad privada del país, o que ya forman parte de él, para brindar protección a viviendas, edificios, conjuntos residenciales, locales comerciales y espacios públicos previamente autorizados, entre otros lugares.",
+        "Para empresas: todos los cursos cuentan con franquicia tributaria y sus respectivos códigos SENCE."
+      ],
+      "puntos": [
+        {
+          "t": "Franquicia tributaria",
+          "d": "Todos los cursos para empresas cuentan con códigos SENCE."
+        },
+        {
+          "t": "Aula Virtual Corporativa",
+          "d": "Plataforma para capacitar de forma permanente a los equipos."
+        },
+        {
+          "t": "Cursos a medida",
+          "d": "Como OTEC propia, levantamos y cargamos en la plataforma los cursos que un cliente requiera."
+        },
+        {
+          "t": "Ámbito marítimo-portuario",
+          "d": "Autorizada para capacitación y prestación de servicios en seguridad privada marítimo-portuaria."
+        }
+      ]
+    },
+    {
+      "slug": "anfitriones-en-recintos-de-salud",
+      "nombre": "Anfitriones",
+      "etiqueta": "Servicios generales",
+      "logo": "logo-servicios",
+      "foto": true,
+      "resumen": "Atención preferente, orientación e información a usuarios y funcionarios en recintos de salud.",
+      "titulo": "Servicio de anfitriones en recintos de salud | GSC Chile",
+      "descripcion": "Anfitriones de GSC Chile para hospitales y recintos de salud: orientación a usuarios, apoyo a ventanillas, control de accesos y visitas.",
+      "bajada": "Atención preferente, orientación e información para usuarios y funcionarios de hospitales y recintos de salud.",
+      "parrafos": [
+        "El servicio de anfitriones tiene como objetivo prestar atención preferente a los usuarios que concurren diariamente al hospital en busca de atención médica. Entregan la ubicación exacta de ventanillas y especialidades, y cooperan con los funcionarios de los distintos servicios mediante la entrega de números y la separación de filas.",
+        "Es un servicio transversal: su apoyo y colaboración alcanza tanto a usuarios como a funcionarios del mismo hospital, desarrollándose en distintos puestos."
+      ],
+      "puestos": [
+        "Acceso principal",
+        "Estacionamientos",
+        "CAEs",
+        "Tótem de farmacia e imagenología",
+        "Control de visitas",
+        "Toma de muestras",
+        "Dirección",
+        "Control de funcionarios"
+      ],
+      "gestion": [
+        {
+          "t": "Supervisor de anfitriones",
+          "d": "Administra, dirige y controla a diario los recursos humanos y técnicos, y reporta a la gerencia y al administrador del contrato."
+        },
+        {
+          "t": "Medición de calidad",
+          "d": "Encuesta de satisfacción a usuarios mediante código QR, listas de chequeo y evaluaciones en terreno."
+        },
+        {
+          "t": "Capacitación permanente",
+          "d": "A través de nuestra OTEC y del Aula Virtual Corporativa, con talleres de apoyo a cargo de un psicólogo laboral."
+        },
+        {
+          "t": "Equipamiento e imagen",
+          "d": "Uniforme corporativo, credencial de identificación y equipos de radio para la comunicación del equipo."
+        }
+      ],
+      "resultados": [
+        {
+          "n": "32",
+          "t": "anfitriones y 1 supervisor en el Hospital de Puerto Montt"
+        },
+        {
+          "n": "↓",
+          "t": "Bajó considerablemente el nivel de reclamos de usuarios"
+        },
+        {
+          "n": "↑",
+          "t": "Aumentaron las felicitaciones a través de la OIRS"
+        },
+        {
+          "n": "-",
+          "t": "Modelo replicado en el Hospital de Calbuco"
+        }
+      ]
+    },
+    {
+      "slug": "aerovigilancia-con-drones",
+      "nombre": "Aerovigilancia con drones",
+      "etiqueta": "M12 Drone Security",
+      "logo": "logo-drone",
+      "resumen": "Servicio de aerovigilancia con drones, con respaldo de DGAC Chile.",
+      "titulo": "Aerovigilancia con drones | M12 Drone Security · GSC Chile",
+      "descripcion": "Servicio de aerovigilancia con drones de GSC Chile, bajo la marca M12 Drone Security y con respaldo de DGAC Chile.",
+      "bajada": "Servicio de aerovigilancia con drones, con respaldo de DGAC Chile.",
+      "parrafos": [
+        "GSC Chile suma a su oferta el servicio de aerovigilancia con drones, desarrollado bajo la marca M12 Drone Security y respaldado por DGAC Chile."
+      ],
+      "puntos": [
+        {
+          "t": "Respaldo DGAC",
+          "d": "Aerovigilancia con drones certificada ante DGAC Chile."
+        },
+        {
+          "t": "Integrado a su seguridad",
+          "d": "Complementa los servicios de guardias de seguridad de GSC Chile."
+        }
+      ]
+    }
+  ],
+  "certificaciones": [
+    {
+      "img": "cert-nch2728",
+      "t": "NCh 2728"
+    },
+    {
+      "img": "cert-dgac",
+      "t": "Aerovigilancia con drones"
+    },
+    {
+      "img": "cert-os10",
+      "t": "OS.10 de Carabineros de Chile"
+    },
+    {
+      "img": "cert-armada",
+      "t": "Guardias de seguridad marítimo-portuario"
+    },
+    {
+      "img": "cert-spd",
+      "t": "Subsecretaría de Prevención del Delito"
+    }
+  ],
+  "clientes": [
+    "Universidad de Los Lagos",
+    "Agrícola del Norte",
+    "Corteva Agriscience",
+    "SOPRODI",
+    "Gestora Mas Hogar",
+    "Constructora Salfa",
+    "Tritec",
+    "IST"
+  ]
+}

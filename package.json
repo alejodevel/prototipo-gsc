@@ -1,0 +1,24 @@
+{
+  "name": "gsc-prototipo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "imagenes": "node fuente/imagenes.js",
+    "build": "node fuente/build.js",
+    "ver": "node fuente/servir.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/jost": "^5.3.1",
+    "@fontsource/outfit": "^5.3.1",
+    "@fontsource/red-hat-display": "^5.3.1",
+    "sharp": "^0.35.6"
+  },
+  "private": true
+}
