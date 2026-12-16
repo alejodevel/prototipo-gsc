@@ -18,9 +18,9 @@
 <link rel="preload" href="../../fonts/jost-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 
 <link rel="stylesheet" href="../../css/estilos.css">
-<script>try{var e=localStorage.getItem('gsc-estilo');if(e&&e!=='1')document.documentElement.setAttribute('data-estilo',e)}catch(_){}</script>
+<script>try{var r=document.documentElement,a=localStorage.getItem('gsc-paleta'),t=localStorage.getItem('gsc-tipo');if(a&&a!=='1')r.setAttribute('data-paleta',a);if(t&&t!=='1')r.setAttribute('data-tipo',t)}catch(_){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.gscchile.cl/#org","name":"GSC Chile Seguridad Privada","url":"https://www.gscchile.cl/","logo":"https://www.gscchile.cl/img/logo-gsc-480.webp","email":"info@gscchile.cl","telephone":["+56 9 5014 4679","+56 9 7797 8418"],"sameAs":["https://www.facebook.com/GSCChileSeguridad","https://www.instagram.com/gsc_chile_seguridad_privada/"],"areaServed":["Región de Arica y Parinacota","Región de Los Lagos"]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.gscchile.cl/"},{"@type":"ListItem","position":2,"name":"Servicios","item":"https://www.gscchile.cl/#servicios"},{"@type":"ListItem","position":3,"name":"Anfitriones","item":"https://www.gscchile.cl/servicios/anfitriones-en-recintos-de-salud/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.gscchile.cl/"},{"@type":"ListItem","position":2,"name":"Servicios","item":"https://www.gscchile.cl/servicios/"},{"@type":"ListItem","position":3,"name":"Anfitriones","item":"https://www.gscchile.cl/servicios/anfitriones-en-recintos-de-salud/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Anfitriones","description":"Anfitriones de GSC Chile para hospitales y recintos de salud: orientación a usuarios, apoyo a ventanillas, control de accesos y visitas.","url":"https://www.gscchile.cl/servicios/anfitriones-en-recintos-de-salud/","provider":{"@id":"https://www.gscchile.cl/#org"},"areaServed":["Región de Arica y Parinacota","Región de Los Lagos"]}</script>
 </head>
 <body class="landing">
@@ -29,11 +29,12 @@
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="hd " id="hd">
   <div class="wrap hd__in">
-    <a class="hd__logo" href="../../" aria-label="GSC Chile, inicio"><img src="../../img/logo-gsc-96.webp" srcset="../../img/logo-gsc-96.webp 96w, ../../img/logo-gsc-192.webp 192w" sizes="56px" width="56" height="56" alt="GSC Chile Seguridad Privada"></a>
+    <a class="hd__logo" href="../../" aria-label="GSC Chile, inicio"><img src="../../img/logo-gsc-96.webp" srcset="../../img/logo-gsc-96.webp 96w, ../../img/logo-gsc-192.webp 192w" sizes="76px" width="76" height="76" alt="GSC Chile Seguridad Privada"></a>
     <nav class="nav" id="nav" aria-label="Principal">
       <ul class="nav__list">
         <li><a href="../../">Inicio</a></li>
-        <li class="has-sub"><a href="../../#servicios" aria-haspopup="true">Servicios <svg class="ic ic--s" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></a>
+        <li><a href="../../nosotros/">Nosotros</a></li>
+        <li class="has-sub"><a href="../../servicios/" aria-haspopup="true">Servicios <svg class="ic ic--s" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></a>
           <ul class="sub"><li><a href="../../servicios/guardias-de-seguridad/">Guardias de seguridad</a></li><li><a href="../../servicios/capacitacion-otec/">Capacitación OTEC</a></li><li><a href="../../servicios/anfitriones-en-recintos-de-salud/">Anfitriones</a></li><li><a href="../../servicios/aerovigilancia-con-drones/">Aerovigilancia con drones</a></li></ul></li>
         <li><a href="../../trabaja-con-nosotros/">Trabaja con nosotros</a></li>
         <li><a href="../../contacto/">Contacto</a></li>
@@ -46,6 +47,7 @@
     <a class="hd__aula" href="https://aulagscchile.cl/login/index.php" target="_blank" rel="noopener" aria-label="Aula Virtual"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-cap"/></svg></a>
     <button class="hd__burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></button>
   </div>
+  <i class="hd__bar" id="hbar" aria-hidden="true"></i>
 </header>
 <main id="main">
 
@@ -53,10 +55,10 @@
         <source media="(max-width:760px)" srcset="../../img/orientacion-m-680.webp 680w, ../../img/orientacion-m-480.webp 480w" sizes="100vw">
         <img src="../../img/orientacion-1536.webp" srcset="../../img/orientacion-1536.webp 1536w, ../../img/orientacion-1024.webp 1024w, ../../img/orientacion-640.webp 640w" sizes="100vw" alt="Anfitrión de GSC Chile orientando a una persona en el acceso de un hospital" width="1536" height="1024" style="--pos:75% 40%;--posm:50% 40%" fetchpriority="high"></picture><div class="hero__shade"></div>
   <div class="wrap phero__body">
-    <nav class="crumbs" aria-label="Ruta"><ol><li><a href="../../">Inicio</a></li><li><a href="../../#servicios">Servicios</a></li><li aria-current="page">Anfitriones</li></ol></nav>
+    <nav class="crumbs" aria-label="Ruta"><ol><li><a href="../../">Inicio</a></li><li><a href="../">Servicios</a></li><li aria-current="page">Anfitriones</li></ol></nav>
     <p class="kick kick--l"><span></span>Servicios generales</p>
     <h1>Anfitriones</h1>
-    <p class="hero__sub">Atención preferente, orientación e información para usuarios y funcionarios de hospitales y recintos de salud.</p>
+    <p class="hero__sub">Personas comprometidas con la excelencia operacional.</p>
     <div class="btns"><a class="btn btn--primary" href="https://wa.me/56950144679?text=Hola%2C%20quisiera%20que%20me%20cuenten%20c%C3%B3mo%20pueden%20ayudarme." target="_blank" rel="noopener" title="Se abre WhatsApp"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>Cuéntenos cómo ayudarlo</span></a><a class="btn btn--ghost" href="#detalle"><span>Conocer más</span><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
   </div>
 </section>
@@ -66,11 +68,13 @@
     <div class="split__txt rv">
       <p class="kick"><span></span>Descripción</p>
       <h2 id="t-det">Sobre este servicio</h2>
-      <p>El servicio de anfitriones tiene como objetivo prestar atención preferente a los usuarios que concurren diariamente al hospital en busca de atención médica. Entregan la ubicación exacta de ventanillas y especialidades, y cooperan con los funcionarios de los distintos servicios mediante la entrega de números y la separación de filas.</p><p>Es un servicio transversal: su apoyo y colaboración alcanza tanto a usuarios como a funcionarios del mismo hospital, desarrollándose en distintos puestos.</p>
+      <p>Proporcionamos soluciones especializadas de externalización de personal mediante servicios de anfitriones y auxiliares de servicio, adaptados a las necesidades de instituciones públicas y privadas. Nuestro personal está preparado para desarrollar funciones de atención, orientación, asistencia a usuarios y apoyo operacional, especialmente en instituciones de salud y otros sectores productivos.</p><p>Respaldamos nuestros servicios mediante capacitación, supervisión y gestión del desempeño, contribuyendo a mejorar la experiencia de los usuarios, la eficiencia y la calidad operacional de nuestros clientes.</p><p>En recintos de salud, el servicio de anfitriones tiene como objetivo prestar atención preferente a los usuarios que concurren diariamente al hospital. Entregan la ubicación exacta de ventanillas y especialidades, y cooperan con los funcionarios de los distintos servicios mediante la entrega de números y la separación de filas. Es un servicio transversal: su apoyo alcanza tanto a usuarios como a funcionarios, y se desarrolla en distintos puestos.</p>
     </div>
     <div class="split__media rv"><div class="frame"><img class="" src="../../img/equipo-1536.webp" srcset="../../img/equipo-1536.webp 1536w, ../../img/equipo-1024.webp 1024w, ../../img/equipo-640.webp 640w" sizes="(max-width:900px) 92vw, 560px" alt="Equipo de anfitriones de GSC Chile" width="1536" height="1024" loading="lazy" decoding="async"></div></div>
   </div>
 </section>
+
+
 
 
 <section class="sec sec--paper" aria-labelledby="t-pue">
@@ -86,6 +90,8 @@
     <ul class="pts rv"><li><span class="pts__n">01</span><h3>Supervisor de anfitriones</h3><p>Administra, dirige y controla a diario los recursos humanos y técnicos, y reporta a la gerencia y al administrador del contrato.</p></li><li><span class="pts__n">02</span><h3>Medición de calidad</h3><p>Encuesta de satisfacción a usuarios mediante código QR, listas de chequeo y evaluaciones en terreno.</p></li><li><span class="pts__n">03</span><h3>Capacitación permanente</h3><p>A través de nuestra OTEC y del Aula Virtual Corporativa, con talleres de apoyo a cargo de un psicólogo laboral.</p></li><li><span class="pts__n">04</span><h3>Equipamiento e imagen</h3><p>Uniforme corporativo, credencial de identificación y equipos de radio para la comunicación del equipo.</p></li></ul>
   </div>
 </section>
+
+
 
 
 <section class="sec sec--dark feat feat--solo" aria-labelledby="t-res">
@@ -130,7 +136,7 @@
       <div class="card__body">
         <p class="card__tag">M12 Drone Security</p>
         <h3><a href="../../servicios/aerovigilancia-con-drones/">Aerovigilancia con drones</a></h3>
-        <p>Servicio de aerovigilancia con drones, con respaldo de DGAC Chile.</p>
+        <p>Aerovigilancia con drones de última generación: operación diurna y nocturna, visión térmica e inteligencia artificial.</p>
         <a class="btn btn--line" href="../../servicios/aerovigilancia-con-drones/"><span>Conocer más</span><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
       </div>
     </li></ul></div>
@@ -147,6 +153,7 @@
     <div><h3>Servicios</h3><ul><li><a href="../../servicios/guardias-de-seguridad/">Guardias de seguridad</a></li><li><a href="../../servicios/capacitacion-otec/">Capacitación OTEC</a></li><li><a href="../../servicios/anfitriones-en-recintos-de-salud/">Anfitriones</a></li><li><a href="../../servicios/aerovigilancia-con-drones/">Aerovigilancia con drones</a></li></ul></div>
     <div><h3>Navegación</h3><ul>
       <li><a href="../../">Inicio</a></li>
+      <li><a href="../../nosotros/">Nosotros</a></li>
       <li><a href="../../trabaja-con-nosotros/">Trabaja con nosotros</a></li>
       <li><a href="../../contacto/">Contacto</a></li>
       <li><a href="https://aulagscchile.cl/login/index.php" target="_blank" rel="noopener">Aula Virtual</a></li>
@@ -163,9 +170,14 @@
 <a class="wafab" href="https://wa.me/56950144679?text=Hola%2C%20quisiera%20que%20me%20cuenten%20c%C3%B3mo%20pueden%20ayudarme." target="_blank" rel="noopener" title="Se abre WhatsApp" aria-label="Escríbenos por WhatsApp"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>Cuéntenos cómo ayudarlo</span></a>
 <div class="est" id="est">
 <div class="est__panel" id="est-panel" role="group" aria-label="Estilos del prototipo"><p class="est__t">Estilo del prototipo</p>
-<button type="button" class="est__o" data-estilo-op="1" aria-pressed="true"><span class="est__sw"><b style="background:#08161f"></b><b style="background:#17405f"></b><b style="background:#78b7c9"></b><b style="background:#ffe600"></b></span><span><strong>Opción 1</strong><span>Azul profundo y amarillo · Jost</span></span></button>
-<button type="button" class="est__o" data-estilo-op="2" aria-pressed="false"><span class="est__sw"><b style="background:#111315"></b><b style="background:#363d44"></b><b style="background:#c9b48a"></b><b style="background:#c9a24b"></b></span><span><strong>Opción 2</strong><span>Grafito y oro · Outfit</span></span></button>
-<button type="button" class="est__o" data-estilo-op="3" aria-pressed="false"><span class="est__sw"><b style="background:#061c18"></b><b style="background:#14584a"></b><b style="background:#8fcdb8"></b><b style="background:#d4f25c"></b></span><span><strong>Opción 3</strong><span>Verde profundo y lima · Red Hat Display</span></span></button>
+<p class="est__g">Paleta de colores</p>
+<button type="button" class="est__o" data-paleta-op="1" aria-pressed="true"><span class="est__sw"><b style="background:#08161f"></b><b style="background:#17405f"></b><b style="background:#78b7c9"></b><b style="background:#ffe600"></b></span><span><strong>Opción 1</strong><span>Azul profundo y amarillo</span></span></button>
+<button type="button" class="est__o" data-paleta-op="2" aria-pressed="false"><span class="est__sw"><b style="background:#111315"></b><b style="background:#363d44"></b><b style="background:#c9b48a"></b><b style="background:#c9a24b"></b></span><span><strong>Opción 2</strong><span>Grafito y oro</span></span></button>
+<button type="button" class="est__o" data-paleta-op="3" aria-pressed="false"><span class="est__sw"><b style="background:#061c18"></b><b style="background:#14584a"></b><b style="background:#8fcdb8"></b><b style="background:#d4f25c"></b></span><span><strong>Opción 3</strong><span>Verde profundo y lima</span></span></button>
+<p class="est__g">Tipografía</p>
+<button type="button" class="est__o" data-tipo-op="1" aria-pressed="true"><span class="est__aa" style="font-family:Jost,sans-serif;font-weight:300">Aa</span><span><strong>Opción 1</strong><span>Jost</span></span></button>
+<button type="button" class="est__o" data-tipo-op="2" aria-pressed="false"><span class="est__aa" style="font-family:Outfit,sans-serif;font-weight:300">Aa</span><span><strong>Opción 2</strong><span>Outfit</span></span></button>
+<button type="button" class="est__o" data-tipo-op="3" aria-pressed="false"><span class="est__aa" style="font-family:"Red Hat Display",sans-serif;font-weight:300">Aa</span><span><strong>Opción 3</strong><span>Red Hat Display</span></span></button>
 </div>
 <button type="button" class="est__btn" id="est-btn" aria-expanded="false" aria-controls="est-panel"><i><b style="background:#ffe600"></b><b style="background:#78b7c9"></b></i>Estilo</button>
 </div>

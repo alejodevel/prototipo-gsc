@@ -1,0 +1,42 @@
+{
+ "cliente-salfa": {
+  "w": 260,
+  "h": 25
+ },
+ "cliente-dyc": {
+  "w": 251,
+  "h": 112
+ },
+ "cliente-decapital": {
+  "w": 174,
+  "h": 112
+ },
+ "cliente-tritec": {
+  "w": 200,
+  "h": 101
+ },
+ "cliente-ist": {
+  "w": 207,
+  "h": 112
+ },
+ "cliente-ulagos": {
+  "w": 257,
+  "h": 95
+ },
+ "cliente-agricola-norte": {
+  "w": 166,
+  "h": 112
+ },
+ "cliente-corteva": {
+  "w": 260,
+  "h": 51
+ },
+ "cliente-soprodi": {
+  "w": 161,
+  "h": 112
+ },
+ "cliente-mashogar": {
+  "w": 234,
+  "h": 94
+ }
+}

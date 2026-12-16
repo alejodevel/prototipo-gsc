@@ -18,7 +18,7 @@
 <link rel="preload" href="../fonts/jost-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 
 <link rel="stylesheet" href="../css/estilos.css">
-<script>try{var e=localStorage.getItem('gsc-estilo');if(e&&e!=='1')document.documentElement.setAttribute('data-estilo',e)}catch(_){}</script>
+<script>try{var r=document.documentElement,a=localStorage.getItem('gsc-paleta'),t=localStorage.getItem('gsc-tipo');if(a&&a!=='1')r.setAttribute('data-paleta',a);if(t&&t!=='1')r.setAttribute('data-tipo',t)}catch(_){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.gscchile.cl/#org","name":"GSC Chile Seguridad Privada","url":"https://www.gscchile.cl/","logo":"https://www.gscchile.cl/img/logo-gsc-480.webp","email":"info@gscchile.cl","telephone":["+56 9 5014 4679","+56 9 7797 8418"],"sameAs":["https://www.facebook.com/GSCChileSeguridad","https://www.instagram.com/gsc_chile_seguridad_privada/"],"areaServed":["Región de Arica y Parinacota","Región de Los Lagos"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.gscchile.cl/"},{"@type":"ListItem","position":2,"name":"Contacto","item":"https://www.gscchile.cl/contacto/"}]}</script>
 </head>
@@ -28,11 +28,12 @@
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="hd " id="hd">
   <div class="wrap hd__in">
-    <a class="hd__logo" href="../" aria-label="GSC Chile, inicio"><img src="../img/logo-gsc-96.webp" srcset="../img/logo-gsc-96.webp 96w, ../img/logo-gsc-192.webp 192w" sizes="56px" width="56" height="56" alt="GSC Chile Seguridad Privada"></a>
+    <a class="hd__logo" href="../" aria-label="GSC Chile, inicio"><img src="../img/logo-gsc-96.webp" srcset="../img/logo-gsc-96.webp 96w, ../img/logo-gsc-192.webp 192w" sizes="76px" width="76" height="76" alt="GSC Chile Seguridad Privada"></a>
     <nav class="nav" id="nav" aria-label="Principal">
       <ul class="nav__list">
         <li><a href="../">Inicio</a></li>
-        <li class="has-sub"><a href="../#servicios" aria-haspopup="true">Servicios <svg class="ic ic--s" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></a>
+        <li><a href="../nosotros/">Nosotros</a></li>
+        <li class="has-sub"><a href="../servicios/" aria-haspopup="true">Servicios <svg class="ic ic--s" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></a>
           <ul class="sub"><li><a href="../servicios/guardias-de-seguridad/">Guardias de seguridad</a></li><li><a href="../servicios/capacitacion-otec/">Capacitación OTEC</a></li><li><a href="../servicios/anfitriones-en-recintos-de-salud/">Anfitriones</a></li><li><a href="../servicios/aerovigilancia-con-drones/">Aerovigilancia con drones</a></li></ul></li>
         <li><a href="../trabaja-con-nosotros/">Trabaja con nosotros</a></li>
         <li><a href="../contacto/">Contacto</a></li>
@@ -45,6 +46,7 @@
     <a class="hd__aula" href="https://aulagscchile.cl/login/index.php" target="_blank" rel="noopener" aria-label="Aula Virtual"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-cap"/></svg></a>
     <button class="hd__burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></button>
   </div>
+  <i class="hd__bar" id="hbar" aria-hidden="true"></i>
 </header>
 <main id="main">
 
@@ -90,6 +92,7 @@
     <div><h3>Servicios</h3><ul><li><a href="../servicios/guardias-de-seguridad/">Guardias de seguridad</a></li><li><a href="../servicios/capacitacion-otec/">Capacitación OTEC</a></li><li><a href="../servicios/anfitriones-en-recintos-de-salud/">Anfitriones</a></li><li><a href="../servicios/aerovigilancia-con-drones/">Aerovigilancia con drones</a></li></ul></div>
     <div><h3>Navegación</h3><ul>
       <li><a href="../">Inicio</a></li>
+      <li><a href="../nosotros/">Nosotros</a></li>
       <li><a href="../trabaja-con-nosotros/">Trabaja con nosotros</a></li>
       <li><a href="../contacto/">Contacto</a></li>
       <li><a href="https://aulagscchile.cl/login/index.php" target="_blank" rel="noopener">Aula Virtual</a></li>
@@ -106,9 +109,14 @@
 <a class="wafab" href="https://wa.me/56950144679?text=Hola%2C%20quisiera%20que%20me%20cuenten%20c%C3%B3mo%20pueden%20ayudarme." target="_blank" rel="noopener" title="Se abre WhatsApp" aria-label="Escríbenos por WhatsApp"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>Cuéntenos cómo ayudarlo</span></a>
 <div class="est" id="est">
 <div class="est__panel" id="est-panel" role="group" aria-label="Estilos del prototipo"><p class="est__t">Estilo del prototipo</p>
-<button type="button" class="est__o" data-estilo-op="1" aria-pressed="true"><span class="est__sw"><b style="background:#08161f"></b><b style="background:#17405f"></b><b style="background:#78b7c9"></b><b style="background:#ffe600"></b></span><span><strong>Opción 1</strong><span>Azul profundo y amarillo · Jost</span></span></button>
-<button type="button" class="est__o" data-estilo-op="2" aria-pressed="false"><span class="est__sw"><b style="background:#111315"></b><b style="background:#363d44"></b><b style="background:#c9b48a"></b><b style="background:#c9a24b"></b></span><span><strong>Opción 2</strong><span>Grafito y oro · Outfit</span></span></button>
-<button type="button" class="est__o" data-estilo-op="3" aria-pressed="false"><span class="est__sw"><b style="background:#061c18"></b><b style="background:#14584a"></b><b style="background:#8fcdb8"></b><b style="background:#d4f25c"></b></span><span><strong>Opción 3</strong><span>Verde profundo y lima · Red Hat Display</span></span></button>
+<p class="est__g">Paleta de colores</p>
+<button type="button" class="est__o" data-paleta-op="1" aria-pressed="true"><span class="est__sw"><b style="background:#08161f"></b><b style="background:#17405f"></b><b style="background:#78b7c9"></b><b style="background:#ffe600"></b></span><span><strong>Opción 1</strong><span>Azul profundo y amarillo</span></span></button>
+<button type="button" class="est__o" data-paleta-op="2" aria-pressed="false"><span class="est__sw"><b style="background:#111315"></b><b style="background:#363d44"></b><b style="background:#c9b48a"></b><b style="background:#c9a24b"></b></span><span><strong>Opción 2</strong><span>Grafito y oro</span></span></button>
+<button type="button" class="est__o" data-paleta-op="3" aria-pressed="false"><span class="est__sw"><b style="background:#061c18"></b><b style="background:#14584a"></b><b style="background:#8fcdb8"></b><b style="background:#d4f25c"></b></span><span><strong>Opción 3</strong><span>Verde profundo y lima</span></span></button>
+<p class="est__g">Tipografía</p>
+<button type="button" class="est__o" data-tipo-op="1" aria-pressed="true"><span class="est__aa" style="font-family:Jost,sans-serif;font-weight:300">Aa</span><span><strong>Opción 1</strong><span>Jost</span></span></button>
+<button type="button" class="est__o" data-tipo-op="2" aria-pressed="false"><span class="est__aa" style="font-family:Outfit,sans-serif;font-weight:300">Aa</span><span><strong>Opción 2</strong><span>Outfit</span></span></button>
+<button type="button" class="est__o" data-tipo-op="3" aria-pressed="false"><span class="est__aa" style="font-family:"Red Hat Display",sans-serif;font-weight:300">Aa</span><span><strong>Opción 3</strong><span>Red Hat Display</span></span></button>
 </div>
 <button type="button" class="est__btn" id="est-btn" aria-expanded="false" aria-controls="est-panel"><i><b style="background:#ffe600"></b><b style="background:#78b7c9"></b></i>Estilo</button>
 </div>

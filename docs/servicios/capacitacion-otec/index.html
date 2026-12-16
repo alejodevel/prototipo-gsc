@@ -18,9 +18,9 @@
 <link rel="preload" href="../../fonts/jost-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 
 <link rel="stylesheet" href="../../css/estilos.css">
-<script>try{var e=localStorage.getItem('gsc-estilo');if(e&&e!=='1')document.documentElement.setAttribute('data-estilo',e)}catch(_){}</script>
+<script>try{var r=document.documentElement,a=localStorage.getItem('gsc-paleta'),t=localStorage.getItem('gsc-tipo');if(a&&a!=='1')r.setAttribute('data-paleta',a);if(t&&t!=='1')r.setAttribute('data-tipo',t)}catch(_){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.gscchile.cl/#org","name":"GSC Chile Seguridad Privada","url":"https://www.gscchile.cl/","logo":"https://www.gscchile.cl/img/logo-gsc-480.webp","email":"info@gscchile.cl","telephone":["+56 9 5014 4679","+56 9 7797 8418"],"sameAs":["https://www.facebook.com/GSCChileSeguridad","https://www.instagram.com/gsc_chile_seguridad_privada/"],"areaServed":["Región de Arica y Parinacota","Región de Los Lagos"]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.gscchile.cl/"},{"@type":"ListItem","position":2,"name":"Servicios","item":"https://www.gscchile.cl/#servicios"},{"@type":"ListItem","position":3,"name":"Capacitación OTEC","item":"https://www.gscchile.cl/servicios/capacitacion-otec/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.gscchile.cl/"},{"@type":"ListItem","position":2,"name":"Servicios","item":"https://www.gscchile.cl/servicios/"},{"@type":"ListItem","position":3,"name":"Capacitación OTEC","item":"https://www.gscchile.cl/servicios/capacitacion-otec/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Capacitación OTEC","description":"OTEC de GSC Chile: cursos para vigilantes privados, guardias, porteros, nocheros y rondines. Franquicia tributaria y códigos SENCE.","url":"https://www.gscchile.cl/servicios/capacitacion-otec/","provider":{"@id":"https://www.gscchile.cl/#org"},"areaServed":["Región de Arica y Parinacota","Región de Los Lagos"]}</script>
 </head>
 <body class="landing">
@@ -29,11 +29,12 @@
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="hd " id="hd">
   <div class="wrap hd__in">
-    <a class="hd__logo" href="../../" aria-label="GSC Chile, inicio"><img src="../../img/logo-gsc-96.webp" srcset="../../img/logo-gsc-96.webp 96w, ../../img/logo-gsc-192.webp 192w" sizes="56px" width="56" height="56" alt="GSC Chile Seguridad Privada"></a>
+    <a class="hd__logo" href="../../" aria-label="GSC Chile, inicio"><img src="../../img/logo-gsc-96.webp" srcset="../../img/logo-gsc-96.webp 96w, ../../img/logo-gsc-192.webp 192w" sizes="76px" width="76" height="76" alt="GSC Chile Seguridad Privada"></a>
     <nav class="nav" id="nav" aria-label="Principal">
       <ul class="nav__list">
         <li><a href="../../">Inicio</a></li>
-        <li class="has-sub"><a href="../../#servicios" aria-haspopup="true">Servicios <svg class="ic ic--s" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></a>
+        <li><a href="../../nosotros/">Nosotros</a></li>
+        <li class="has-sub"><a href="../../servicios/" aria-haspopup="true">Servicios <svg class="ic ic--s" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></a>
           <ul class="sub"><li><a href="../../servicios/guardias-de-seguridad/">Guardias de seguridad</a></li><li><a href="../../servicios/capacitacion-otec/">Capacitación OTEC</a></li><li><a href="../../servicios/anfitriones-en-recintos-de-salud/">Anfitriones</a></li><li><a href="../../servicios/aerovigilancia-con-drones/">Aerovigilancia con drones</a></li></ul></li>
         <li><a href="../../trabaja-con-nosotros/">Trabaja con nosotros</a></li>
         <li><a href="../../contacto/">Contacto</a></li>
@@ -46,15 +47,16 @@
     <a class="hd__aula" href="https://aulagscchile.cl/login/index.php" target="_blank" rel="noopener" aria-label="Aula Virtual"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-cap"/></svg></a>
     <button class="hd__burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></button>
   </div>
+  <i class="hd__bar" id="hbar" aria-hidden="true"></i>
 </header>
 <main id="main">
 
 <section class="phero phero--emb"><div class="phero__emb"><img src="../../img/logo-capacitacion-480.webp" alt="" width="360" height="360" fetchpriority="high"></div>
   <div class="wrap phero__body">
-    <nav class="crumbs" aria-label="Ruta"><ol><li><a href="../../">Inicio</a></li><li><a href="../../#servicios">Servicios</a></li><li aria-current="page">Capacitación OTEC</li></ol></nav>
+    <nav class="crumbs" aria-label="Ruta"><ol><li><a href="../../">Inicio</a></li><li><a href="../">Servicios</a></li><li aria-current="page">Capacitación OTEC</li></ol></nav>
     <p class="kick kick--l"><span></span>Capacitación</p>
     <h1>Capacitación OTEC</h1>
-    <p class="hero__sub">Formación y perfeccionamiento para quienes trabajan, o quieren trabajar, en el sistema de seguridad privada.</p>
+    <p class="hero__sub">Formamos profesionales para los nuevos desafíos de la seguridad privada.</p>
     <div class="btns"><a class="btn btn--primary" href="https://wa.me/56950144679?text=Hola%2C%20quisiera%20que%20me%20cuenten%20c%C3%B3mo%20pueden%20ayudarme." target="_blank" rel="noopener" title="Se abre WhatsApp"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>Cuéntenos cómo ayudarlo</span></a><a class="btn btn--ghost" href="#detalle"><span>Conocer más</span><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
   </div>
 </section>
@@ -64,11 +66,13 @@
     <div class="split__txt rv">
       <p class="kick"><span></span>Descripción</p>
       <h2 id="t-det">Sobre este servicio</h2>
-      <p>En su calidad de OTEC, GSC Chile Capacitación presta servicios de capacitación y perfeccionamiento para vigilantes privados, guardias de seguridad, porteros, nocheros, rondines y otros de similar carácter, ajustados a la normativa legal vigente que regula la función.</p><p>Los cursos están enfocados en personas interesadas en incorporarse al sistema de seguridad privada del país, o que ya forman parte de él, para brindar protección a viviendas, edificios, conjuntos residenciales, locales comerciales y espacios públicos previamente autorizados, entre otros lugares.</p><p>Para empresas: todos los cursos cuentan con franquicia tributaria y sus respectivos códigos SENCE.</p>
+      <p>Como Organismo Técnico de Capacitación (OTEC), desarrollamos programas de formación, perfeccionamiento y especialización dirigidos a los distintos componentes del sistema de seguridad privada. Nuestros programas fortalecen las competencias técnicas y operacionales del personal, en conformidad con la normativa legal vigente.</p><p>Contamos con cursos con códigos SENCE y acceso a franquicia tributaria, facilitando a las empresas la formación de equipos altamente preparados para enfrentar las exigencias y desafíos del sector.</p><p>Los cursos están enfocados en personas interesadas en incorporarse al sistema de seguridad privada del país, o que ya forman parte de él: vigilantes privados, guardias de seguridad, porteros, nocheros, rondines y otros de similar carácter.</p>
     </div>
     
   </div>
 </section>
+
+
 
 
 
@@ -78,6 +82,8 @@
     <ul class="pts rv"><li><span class="pts__n">01</span><h3>Franquicia tributaria</h3><p>Todos los cursos para empresas cuentan con códigos SENCE.</p></li><li><span class="pts__n">02</span><h3>Aula Virtual Corporativa</h3><p>Plataforma para capacitar de forma permanente a los equipos.</p></li><li><span class="pts__n">03</span><h3>Cursos a medida</h3><p>Como OTEC propia, levantamos y cargamos en la plataforma los cursos que un cliente requiera.</p></li><li><span class="pts__n">04</span><h3>Ámbito marítimo-portuario</h3><p>Autorizada para capacitación y prestación de servicios en seguridad privada marítimo-portuaria.</p></li></ul>
   </div>
 </section>
+
+
 
 
 
@@ -116,7 +122,7 @@
       <div class="card__body">
         <p class="card__tag">M12 Drone Security</p>
         <h3><a href="../../servicios/aerovigilancia-con-drones/">Aerovigilancia con drones</a></h3>
-        <p>Servicio de aerovigilancia con drones, con respaldo de DGAC Chile.</p>
+        <p>Aerovigilancia con drones de última generación: operación diurna y nocturna, visión térmica e inteligencia artificial.</p>
         <a class="btn btn--line" href="../../servicios/aerovigilancia-con-drones/"><span>Conocer más</span><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
       </div>
     </li></ul></div>
@@ -133,6 +139,7 @@
     <div><h3>Servicios</h3><ul><li><a href="../../servicios/guardias-de-seguridad/">Guardias de seguridad</a></li><li><a href="../../servicios/capacitacion-otec/">Capacitación OTEC</a></li><li><a href="../../servicios/anfitriones-en-recintos-de-salud/">Anfitriones</a></li><li><a href="../../servicios/aerovigilancia-con-drones/">Aerovigilancia con drones</a></li></ul></div>
     <div><h3>Navegación</h3><ul>
       <li><a href="../../">Inicio</a></li>
+      <li><a href="../../nosotros/">Nosotros</a></li>
       <li><a href="../../trabaja-con-nosotros/">Trabaja con nosotros</a></li>
       <li><a href="../../contacto/">Contacto</a></li>
       <li><a href="https://aulagscchile.cl/login/index.php" target="_blank" rel="noopener">Aula Virtual</a></li>
@@ -149,9 +156,14 @@
 <a class="wafab" href="https://wa.me/56950144679?text=Hola%2C%20quisiera%20que%20me%20cuenten%20c%C3%B3mo%20pueden%20ayudarme." target="_blank" rel="noopener" title="Se abre WhatsApp" aria-label="Escríbenos por WhatsApp"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>Cuéntenos cómo ayudarlo</span></a>
 <div class="est" id="est">
 <div class="est__panel" id="est-panel" role="group" aria-label="Estilos del prototipo"><p class="est__t">Estilo del prototipo</p>
-<button type="button" class="est__o" data-estilo-op="1" aria-pressed="true"><span class="est__sw"><b style="background:#08161f"></b><b style="background:#17405f"></b><b style="background:#78b7c9"></b><b style="background:#ffe600"></b></span><span><strong>Opción 1</strong><span>Azul profundo y amarillo · Jost</span></span></button>
-<button type="button" class="est__o" data-estilo-op="2" aria-pressed="false"><span class="est__sw"><b style="background:#111315"></b><b style="background:#363d44"></b><b style="background:#c9b48a"></b><b style="background:#c9a24b"></b></span><span><strong>Opción 2</strong><span>Grafito y oro · Outfit</span></span></button>
-<button type="button" class="est__o" data-estilo-op="3" aria-pressed="false"><span class="est__sw"><b style="background:#061c18"></b><b style="background:#14584a"></b><b style="background:#8fcdb8"></b><b style="background:#d4f25c"></b></span><span><strong>Opción 3</strong><span>Verde profundo y lima · Red Hat Display</span></span></button>
+<p class="est__g">Paleta de colores</p>
+<button type="button" class="est__o" data-paleta-op="1" aria-pressed="true"><span class="est__sw"><b style="background:#08161f"></b><b style="background:#17405f"></b><b style="background:#78b7c9"></b><b style="background:#ffe600"></b></span><span><strong>Opción 1</strong><span>Azul profundo y amarillo</span></span></button>
+<button type="button" class="est__o" data-paleta-op="2" aria-pressed="false"><span class="est__sw"><b style="background:#111315"></b><b style="background:#363d44"></b><b style="background:#c9b48a"></b><b style="background:#c9a24b"></b></span><span><strong>Opción 2</strong><span>Grafito y oro</span></span></button>
+<button type="button" class="est__o" data-paleta-op="3" aria-pressed="false"><span class="est__sw"><b style="background:#061c18"></b><b style="background:#14584a"></b><b style="background:#8fcdb8"></b><b style="background:#d4f25c"></b></span><span><strong>Opción 3</strong><span>Verde profundo y lima</span></span></button>
+<p class="est__g">Tipografía</p>
+<button type="button" class="est__o" data-tipo-op="1" aria-pressed="true"><span class="est__aa" style="font-family:Jost,sans-serif;font-weight:300">Aa</span><span><strong>Opción 1</strong><span>Jost</span></span></button>
+<button type="button" class="est__o" data-tipo-op="2" aria-pressed="false"><span class="est__aa" style="font-family:Outfit,sans-serif;font-weight:300">Aa</span><span><strong>Opción 2</strong><span>Outfit</span></span></button>
+<button type="button" class="est__o" data-tipo-op="3" aria-pressed="false"><span class="est__aa" style="font-family:"Red Hat Display",sans-serif;font-weight:300">Aa</span><span><strong>Opción 3</strong><span>Red Hat Display</span></span></button>
 </div>
 <button type="button" class="est__btn" id="est-btn" aria-expanded="false" aria-controls="est-panel"><i><b style="background:#ffe600"></b><b style="background:#78b7c9"></b></i>Estilo</button>
 </div>
