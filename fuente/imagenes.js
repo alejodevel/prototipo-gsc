@@ -27,6 +27,20 @@ const lista = [
   ['eq-plano', 'eq-m4-plano.jpg', null, [1280, 800], 76],
   ['eq-frente', 'eq-m4-frente.jpg', null, [1024, 640], 78],
   ['eq-vuelo', 'eq-m4-vuelo.jpg', null, [1024, 640], 78],
+  ['dron-render', 'foto-dron-hero.jpg', null, [2048, 1280, 800], 74],
+  ['dron-render-m', 'foto-dron-hero-m.jpg', null, [860, 600], 78],
+  ['guardia-hero', 'foto-guardia-hero.jpg', null, [2048, 1280, 800], 74],
+  ['guardia-hero-m', 'foto-guardia-par-v.jpg', null, [920, 600], 76],
+  ['guardia-par', 'foto-guardia-par.jpg', null, [1024, 640], 78],
+  ['guardia-par-v', 'foto-guardia-par-v.jpg', null, [800, 480], 78],
+  ['guardia-espalda', 'foto-guardia-espalda.jpg', null, [800, 480], 78],
+  ['guardia-negro', 'foto-guardia-negro.jpg', null, [800, 480], 78],
+  ['guardia-mujer', 'foto-guardia-mujer.jpg', null, [800, 480], 78],
+  ['guardia-brazos', 'foto-guardia-brazos.jpg', { left: 240, top: 0, width: 826, height: 1240 }, [800, 480], 78],
+  ['card-guardias', 'foto-guardia-par.jpg', { left: 0, top: 40, width: 1600, height: 1000 }, [800, 480], 76],
+  ['card-anfitriones', 'foto-orientacion.png', { left: 0, top: 0, width: 1536, height: 960 }, [800, 480], 76],
+  ['card-drones', 'eq-m4-vuelo.jpg', { left: 0, top: 90, width: 1024, height: 640 }, [800, 480], 78],
+  ['video-poster', 'video-poster.jpg', null, [848, 480], 80],
   ['logo-gsc', 'logo-gsc.png', null, [480, 192, 96], 88],
   ['logo-capacitacion', 'logo-capacitacion.png', null, [480, 240], 88],
   ['logo-servicios', 'logo-servicios.png', null, [480, 240], 88],
@@ -63,7 +77,7 @@ const lista = [
   }
   fs.writeFileSync(path.join(__dirname, 'clientes-meta.json'), JSON.stringify(meta, null, 1));
   // Imagen para redes (Open Graph) 1200x630
-  await sharp(path.join(O, 'foto-ascensor.jpg')).extract({ left: 0, top: 120, width: 2048, height: 1075 }).resize(1200, 630).jpeg({ quality: 80 }).toFile(path.join(D, 'og.jpg'));
+  // og.jpg se genera con fuente/og.py (texto + foto de guardias)
   // Favicon desde el emblema
   await sharp(path.join(O, 'logo-gsc.png')).resize(180, 180).png().toFile(path.join(D, 'icono-180.png'));
   await sharp(path.join(O, 'logo-gsc.png')).resize(32, 32).png().toFile(path.join(D, 'icono-32.png'));

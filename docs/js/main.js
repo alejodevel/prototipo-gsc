@@ -142,4 +142,12 @@
     if (!fp.checkValidity()) { fp.reportValidity(); return; }
     ok.hidden = false;
   });
+
+  // Video bajo demanda: nunca se reproduce solo
+  [].slice.call(d.querySelectorAll('.vid__frame')).forEach(function (f) {
+    var v = f.querySelector('video'), b = f.querySelector('.vid__play');
+    if (!v || !b) return;
+    b.addEventListener('click', function () { v.play(); v.focus(); });
+    v.addEventListener('play', function () { f.classList.add('is-play'); });
+  });
 })();

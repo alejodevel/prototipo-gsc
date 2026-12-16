@@ -22,6 +22,8 @@ const ICONS = {
   fb: '<path fill="currentColor" d="M14 8h3V4h-3c-2.2 0-4 1.8-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/>',
   ig: '<g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g>',
   chev: '<path fill="none" stroke="currentColor" stroke-width="1.8" d="M6 9l6 6 6-6"/>',
+  pin: '<g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></g>',
+  play: '<path fill="currentColor" d="M8 5v14l11-7z"/>',
   shield: '<path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
 };
 const sprite = () => `<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">${Object.entries(ICONS).map(([k, v]) => `<symbol id="i-${k}" viewBox="0 0 24 24">${v}</symbol>`).join('')}</svg>`;
@@ -79,6 +81,7 @@ function estilos() {
     ['1', 'Azul profundo y amarillo', ['#08161f', '#17405f', '#78b7c9', '#ffe600']],
     ['2', 'Grafito y oro', ['#111315', '#363d44', '#c9b48a', '#c9a24b']],
     ['3', 'Verde profundo y lima', ['#061c18', '#14584a', '#8fcdb8', '#d4f25c']],
+    ['4', 'Marino, azul y oro (rebranding)', ['#0f2743', '#2f6fb6', '#1ba4b7', '#e2a628']],
   ];
   const tip = [
     ['1', 'Jost', 'Jost'],
@@ -103,6 +106,7 @@ function footer(p) {
     <div class="ft__brand">
       <img src="${p}img/logo-gsc-192.webp" width="96" height="96" alt="GSC Chile Seguridad Privada" loading="lazy">
       <p>Recursos para la seguridad privada. Innovamos y mejoramos el servicio con honestidad, profesionalismo y transparencia.</p>
+      <p class="ft__geo">${ic('pin')}Cobertura en todo Chile</p>
     </div>
     <div><h3>Servicios</h3><ul>${SV.map((s) => `<li><a href="${svUrl(p, s)}">${s.nombre}</a></li>`).join('')}</ul></div>
     <div><h3>Navegación</h3><ul>
@@ -125,7 +129,9 @@ function footer(p) {
 }
 
 // ---------- Estructura base ----------
-function page({ depth, ruta, titulo, descripcion, h, body, solid, jsonld = [], preload = '', og = 'img/og.jpg' }) {
+function page({ depth, ruta, titulo, descripcion, h, body, solid, jsonld = [], preload = '', og = 'img/og.jpg', ogTitulo, ogDescripcion }) {
+  const ogT = ogTitulo || titulo;
+  const ogD = ogDescripcion || descripcion;
   const p = '../'.repeat(depth);
   const canon = `${S.base}/${ruta}`;
   const ld = jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join('\n');
@@ -137,12 +143,13 @@ function page({ depth, ruta, titulo, descripcion, h, body, solid, jsonld = [], p
 <title>${esc(titulo)}</title>
 <meta name="description" content="${esc(descripcion)}">
 <link rel="canonical" href="${canon}">
+<link rel="alternate" hreflang="es-CL" href="${canon}"><link rel="alternate" hreflang="x-default" href="${canon}">
 ${PROTO ? '<meta name="robots" content="noindex, nofollow">' : '<meta name="robots" content="index, follow, max-image-preview:large">'}
 <meta name="theme-color" content="#0a1a28">
 <meta property="og:type" content="website"><meta property="og:locale" content="es_CL"><meta property="og:site_name" content="GSC Chile">
-<meta property="og:title" content="${esc(titulo)}"><meta property="og:description" content="${esc(descripcion)}">
-<meta property="og:url" content="${canon}"><meta property="og:image" content="${S.base}/${og}">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="${esc(ogT)}"><meta property="og:description" content="${esc(ogD)}">
+<meta property="og:url" content="${canon}"><meta property="og:image" content="${S.base}/${og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="GSC Chile: seguridad e innovación en todo Chile">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(ogT)}"><meta name="twitter:description" content="${esc(ogD)}"><meta name="twitter:image" content="${S.base}/${og}">
 <link rel="icon" type="image/png" sizes="32x32" href="${p}img/icono-32.png">
 <link rel="apple-touch-icon" href="${p}img/icono-180.png">
 <link rel="preload" href="${p}fonts/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -168,10 +175,15 @@ ${PROTO ? estilos() : ''}
 const kick = (t) => `<p class="kick"><span></span>${t}</p>`;
 const crumbs = (p, items) => `<nav class="crumbs" aria-label="Ruta"><ol>${items.map((i, k) => (k < items.length - 1 ? `<li><a href="${i[1]}">${i[0]}</a></li>` : `<li aria-current="page">${i[0]}</li>`)).join('')}</ol></nav>`;
 const crumbLD = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map((i, k) => ({ '@type': 'ListItem', position: k + 1, name: i[0], item: i[1] })) });
+const videoLD = (s) => ({ '@context': 'https://schema.org', '@type': 'VideoObject', name: 'DJI Matrice 4T: el dron de aerovigilancia de GSC Chile', description: 'Presentación del dron DJI Matrice 4T de M12 Drone Security: inteligencia artificial, cámara térmica de alta resolución y operación nocturna.', thumbnailUrl: `${S.base}/img/${s.video.poster}-848.webp`, uploadDate: '2026-12-16', duration: s.video.dur, contentUrl: `${S.base}/${s.video.src}`, embedUrl: `${S.base}/servicios/${s.slug}/#video`, inLanguage: 'es' });
 const orgLD = () => ({
   '@context': 'https://schema.org', '@type': 'Organization', '@id': `${S.base}/#org`, name: 'GSC Chile Seguridad Privada', url: S.base + '/',
   logo: `${S.base}/img/logo-gsc-480.webp`, email: S.email, telephone: S.telefonos, sameAs: [S.facebook, S.instagram],
-  areaServed: ['Región de Arica y Parinacota', 'Región de Los Lagos'],
+  description: 'Seguridad privada, aerovigilancia con drones, capacitación OTEC y servicios generales en todo Chile.',
+  slogan: 'Seguridad e innovación en todo Chile',
+  areaServed: { '@type': 'Country', name: 'Chile' },
+  knowsAbout: ['Seguridad privada', 'Guardias de seguridad', 'Capacitación OTEC', 'Aerovigilancia con drones', 'Anfitriones en recintos de salud'],
+  contactPoint: [{ '@type': 'ContactPoint', contactType: 'atención a clientes', telephone: S.telefonos[0], email: S.email, areaServed: 'CL', availableLanguage: 'es' }],
 });
 
 // ---------- Secciones reutilizables ----------
@@ -179,7 +191,7 @@ function serviceCards(p, excluir) {
   const lista = SV.filter((s) => s.slug !== excluir);
   return `<ul class="rail rail--cards">${lista.map((s) => `
     <li class="card">
-      <a class="card__media" href="${svUrl(p, s)}" tabindex="-1" aria-hidden="true"><img src="${p}img/${s.logo}-${s.logo === 'logo-drone' ? 445 : 480}.webp" alt="" width="220" height="220" loading="lazy" decoding="async"></a>
+      <a class="card__media" href="${svUrl(p, s)}" tabindex="-1" aria-hidden="true">${s.cardUnsp ? `<img src="${unsp(s.cardUnsp, 800, 500)}" srcset="${unsp(s.cardUnsp, 480, 300)} 480w, ${unsp(s.cardUnsp, 800, 500)} 800w" sizes="(max-width:760px) 78vw, (max-width:1200px) 45vw, 380px" alt="" width="800" height="500" loading="lazy" decoding="async" data-temporal="unsplash">` : s.card ? `<img src="${p}img/${s.card}-800.webp" srcset="${p}img/${s.card}-480.webp 480w, ${p}img/${s.card}-800.webp 800w" sizes="(max-width:760px) 78vw, (max-width:1200px) 45vw, 380px" alt="" width="800" height="500" loading="lazy" decoding="async">` : `<img class="card__emb" src="${p}img/${s.logo}-${s.logo === 'logo-drone' ? 445 : 480}.webp" alt="" width="220" height="220" loading="lazy" decoding="async">`}</a>
       <div class="card__body">
         <p class="card__tag">${s.etiqueta}</p>
         <h3><a href="${svUrl(p, s)}">${s.nombre}</a></h3>
@@ -222,6 +234,27 @@ function ctaTrabaja(p) {
 </section>`;
 }
 
+// ---------- Mapa de Chile (cobertura nacional) ----------
+const CL = JSON.parse(fs.readFileSync(path.join(__dirname, 'chile.json'), 'utf8'));
+function cobertura() {
+  const pins = Object.values(CL.pins);
+  const W = CL.W;
+  const hp = pins.map(([x, y], i) => `<g class="pin" style="--i:${i}"><circle class="pin__r" cx="${y}" cy="${(W - x).toFixed(1)}" r="4"/><circle class="pin__d" cx="${y}" cy="${(W - x).toFixed(1)}" r="3.4"/></g>`).join('');
+  const vp = pins.map(([x, y], i) => `<g class="pin" style="--i:${i}"><circle class="pin__r" cx="${x}" cy="${y}" r="7"/><circle class="pin__d" cx="${x}" cy="${y}" r="6"/></g>`).join('');
+  return `
+<section class="sec cov" id="cobertura" aria-labelledby="t-cov">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><path id="cl-shape" d="${CL.d}"/></defs></svg>
+  <div class="wrap">
+    <div class="sec__head sec__head--c rv">${kick('Cobertura nacional')}<h2 id="t-cov">Presentes en todo Chile</h2><p>Seguridad privada, capacitación, aerovigilancia con drones y servicios generales para empresas e instituciones de todo el país.</p></div>
+    <figure class="cov__map rv" role="img" aria-label="Mapa esquemático de Chile, de norte a sur, con puntos de referencia en todo el territorio">
+      <svg class="cov__h" viewBox="0 0 1000 ${W}" focusable="false" aria-hidden="true"><use href="#cl-shape" transform="translate(0 ${W}) rotate(-90)"/>${hp}</svg>
+      <svg class="cov__v" viewBox="0 0 ${W} 1000" focusable="false" aria-hidden="true"><use href="#cl-shape"/>${vp}</svg>
+      <figcaption class="cov__ax" aria-hidden="true"><span>Norte</span><i></i><span>Sur</span></figcaption>
+    </figure>
+  </div>
+</section>`;
+}
+
 // ---------- Home ----------
 function home() {
   const p = '';
@@ -239,9 +272,10 @@ function home() {
   <div class="hero__slides">${slides}</div>
   <div class="hero__shade"></div>
   <div class="wrap hero__body">
-    <p class="kick kick--l"><span></span>GSC Chile · Seguridad privada</p>
+    <p class="kick kick--l"><span></span>Seguridad e innovación en todo Chile</p>
     <h1>Somos líderes en recursos para la seguridad privada</h1>
     <p class="hero__sub">Empresa enfocada en innovar y mejorar la seguridad privada, con buenas condiciones laborales para sus trabajadores y un servicio personalizado.</p>
+    <p class="hero__geo">${ic('pin')}Cobertura en todo Chile</p>
     <div class="btns">${WA()}<a class="btn btn--ghost" href="#servicios"><span>Ver servicios</span>${ic('arrow')}</a></div>
   </div>
   <div class="hero__dots wrap" role="group" aria-label="Seleccionar imagen">${D.hero.map((_, i) => `<button type="button" aria-label="Imagen ${i + 1}" aria-current="${i === 0}"></button>`).join('')}</div>
@@ -253,7 +287,7 @@ function home() {
 
 <section class="sec" id="nosotros" aria-labelledby="t-nos">
   <div class="wrap split">
-    <div class="split__media rv"><div class="frame">${pic(p, 'equipo', [1536, 1024, 640], '(max-width:900px) 92vw, 560px', 'Equipo de anfitriones de GSC Chile en el acceso de un recinto de salud', { w: 1536, h: 1024 })}</div></div>
+    <div class="split__media rv"><div class="frame">${pic(p, 'guardia-par', [1024, 640], '(max-width:900px) 92vw, 560px', 'Guardias de seguridad de GSC Chile con casco, chaleco y equipo de comunicación', { w: 1024, h: 683 })}</div></div>
     <div class="split__txt rv">
       ${kick('Quiénes somos')}
       <h2 id="t-nos">Experiencia que respalda. Profesionalismo que genera confianza</h2>
@@ -295,11 +329,13 @@ function home() {
       ${kick('M12 Drone Security')}
       <h2 id="t-dband">Tecnología avanzada al servicio de la seguridad</h2>
       <p>Aerovigilancia con drones de última generación: operación diurna y nocturna, visión térmica e inteligencia artificial.</p>
-      <a class="btn btn--primary" href="${svUrl(p, SV[3])}"><span>Conocer aerovigilancia</span>${ic('arrow')}</a>
+      <div class="btns"><a class="btn btn--primary" href="${svUrl(p, SV[3])}"><span>Conocer aerovigilancia</span>${ic('arrow')}</a><a class="btn btn--ghost" href="${svUrl(p, SV[3])}#video"><span>Ver el video</span>${ic('play')}</a></div>
     </div>
   </div>
   <ul class="wrap dstrip rv">${[['dron-acceso', 'Vista aérea del acceso a un recinto de eventos captada con dron'], ['dron-obra', 'Vista aérea cenital de una obra captada con dron'], ['dron-via', 'Vista aérea de una vía y un recinto captada con dron']].map(([n, a]) => `<li class="hud">${pic(p, n, [640], '(max-width:760px) 70vw, 380px', a, { w: 640, h: 480 })}</li>`).join('')}</ul>
 </section>
+
+${cobertura()}
 
 <section class="sec" id="certificaciones" aria-labelledby="t-cert">
   <div class="wrap">
@@ -323,7 +359,8 @@ ${platTiles()}
 ${ctaTrabaja(p)}
 ${contactBlock(p)}`;
   return page({
-    depth: 0, ruta: '', titulo: 'GSC Chile | Seguridad privada y capacitación OTEC en Arica', descripcion: 'Guardias de seguridad, capacitación OTEC, anfitriones en recintos de salud y aerovigilancia con drones en Arica y Parinacota y Los Lagos.',
+    depth: 0, ruta: '', titulo: 'GSC Chile | Seguridad privada, drones y capacitación en todo Chile', descripcion: 'Seguridad privada, aerovigilancia con drones, capacitación OTEC y servicios generales en todo Chile. Más de 17 años de experiencia, con tecnología e innovación.',
+    ogTitulo: 'GSC Chile · Seguridad e innovación en todo Chile', ogDescripcion: 'Guardias de seguridad, aerovigilancia con drones, capacitación OTEC y servicios generales. Cobertura nacional y más de 17 años de experiencia.',
     h: 'home', body, preload,
     jsonld: [orgLD(), { '@context': 'https://schema.org', '@type': 'WebSite', name: 'GSC Chile', url: S.base + '/', inLanguage: 'es-CL', publisher: { '@id': `${S.base}/#org` } }],
   });
@@ -356,7 +393,11 @@ function contactBlock(p) {
 }
 
 // ---------- Landing de servicio ----------
+// FOTOS TEMPORALES (Unsplash, enlazadas): reemplazar por fotos reales del cliente
+const unsp = (id, w, h) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&q=72&w=${w}${h ? `&h=${h}` : ''}`;
 function heroFoto(p, h) {
+  if (h.unsp) return `<section class="phero phero--foto"><picture>
+        <img src="${unsp(h.unsp, 2000)}" srcset="${unsp(h.unsp, 800)} 800w, ${unsp(h.unsp, 1280)} 1280w, ${unsp(h.unsp, 2000)} 2000w" sizes="100vw" alt="${esc(h.alt)}" width="2000" height="1125" data-temporal="unsplash" style="--pos:${h.pos};--posm:${h.posm}" fetchpriority="high"></picture><div class="hero__shade"></div>`;
   const ss = (n, ws) => ws.map((w) => `${p}img/${n}-${w}.webp ${w}w`).join(', ');
   return `<section class="phero phero--foto"><picture>
         ${h.mov ? `<source media="(max-width:760px)" srcset="${ss(h.mov, h.wm)}" sizes="100vw">` : ''}
@@ -384,13 +425,13 @@ ${hero}
 </section>
 
 <section class="sec" id="detalle" aria-labelledby="t-det">
-  <div class="wrap split split--top ${s.foto ? "" : "split--one"}">
+  <div class="wrap split split--top ${s.foto ? '' : 'split--one'}">
     <div class="split__txt rv">
       ${kick('Descripción')}
       <h2 id="t-det">Sobre este servicio</h2>
       ${s.parrafos.map((t) => `<p>${t}</p>`).join('')}
     </div>
-    ${s.foto ? `<div class="split__media rv"><div class="frame">${pic(p, 'equipo', [1536, 1024, 640], '(max-width:900px) 92vw, 560px', 'Equipo de anfitriones de GSC Chile', { w: 1536, h: 1024 })}</div></div>` : ''}
+    ${s.foto ? (s.foto === true ? `<div class="split__media rv"><div class="frame">${pic(p, 'equipo', [1536, 1024, 640], '(max-width:900px) 92vw, 560px', 'Equipo de anfitriones de GSC Chile', { w: 1536, h: 1024 })}</div></div>` : `<div class="split__media rv"><div class="frame${s.foto.portrait ? ' frame--p' : ''}">${pic(p, s.foto.img, s.foto.w, '(max-width:900px) 92vw, 460px', s.foto.alt, { w: s.foto.dim[0], h: s.foto.dim[1] })}</div></div>`) : ''}
   </div>
 </section>
 
@@ -402,6 +443,14 @@ ${s.mosaico ? `
   </div>
 </section>` : ''}
 
+${s.crew ? `
+<section class="sec sec--paper" aria-labelledby="t-crew">
+  <div class="wrap">
+    <div class="sec__head rv">${kick('Nuestro equipo')}<h2 id="t-crew">Profesionales en terreno</h2><p>Personal acreditado por OS.10 de Carabineros de Chile, con el respaldo de más de 17 años de experiencia.</p></div>
+    <ul class="crew rv">${s.crew.map((g) => `<li>${pic(p, g.img, g.w, '(max-width:760px) 70vw, (max-width:1200px) 25vw, 285px', g.alt, { w: g.dim[0], h: g.dim[1] })}</li>`).join('')}</ul>
+  </div>
+</section>` : ''}
+
 ${s.puestos ? `
 <section class="sec sec--paper" aria-labelledby="t-pue">
   <div class="wrap">
@@ -410,7 +459,7 @@ ${s.puestos ? `
   </div>
 </section>` : ''}
 
-<section class="sec ${s.puestos || s.mosaico ? '' : 'sec--paper'}" aria-labelledby="t-pts">
+<section class="sec ${s.puestos || s.mosaico || s.crew ? '' : 'sec--paper'}" aria-labelledby="t-pts">
   <div class="wrap">
     <div class="sec__head rv">${kick(s.gestion ? 'Cómo gestionamos' : 'Qué ofrecemos')}<h2 id="t-pts">${s.gestion ? 'Gestión y calidad del servicio' : 'Puntos clave'}</h2></div>
     <ul class="pts rv">${(s.gestion || s.puntos).map((x, i) => `<li><span class="pts__n">0${i + 1}</span><h3>${x.t}</h3><p>${x.d}</p></li>`).join('')}</ul>
@@ -422,6 +471,24 @@ ${s.equipos ? `
   <div class="wrap">
     <div class="sec__head rv">${kick('Equipamiento')}<h2 id="t-eqp">Drones de última generación</h2><p>Sistemas de visión térmica, inteligencia artificial y seguimiento inteligente de objetivos.</p></div>
     <ul class="eqrow rv">${s.equipos.map((g) => `<li class="hud">${pic(p, g.img, g.w, '(max-width:760px) 80vw, 40vw', g.alt, { w: g.dim[0], h: g.dim[1] })}</li>`).join('')}</ul>
+  </div>
+</section>` : ''}
+
+${s.video ? `
+<section class="sec sec--paper vid" id="video" aria-labelledby="t-vid">
+  <div class="wrap vid__grid">
+    <div class="vid__txt rv">
+      ${kick('M12 Drone Security')}
+      <h2 id="t-vid">Conoce nuestro dron en detalle</h2>
+      <p>Presentación del DJI Matrice 4T, el equipo con el que operamos: potentes funciones de inteligencia artificial, cámara térmica de alta resolución y capacidad de vuelo nocturno.</p>
+      <ul class="chips">${['Inteligencia artificial', 'Cámara térmica de alta resolución', 'Operación diurna y nocturna'].map((x) => `<li>${ic('check')}${x}</li>`).join('')}</ul>
+    </div>
+    <div class="vid__box rv">
+      <div class="hud vid__frame">
+        <video controls preload="none" playsinline poster="${p}img/${s.video.poster}-848.webp" width="848" height="480" aria-label="Video: presentación del dron DJI Matrice 4T de GSC Chile"><source src="${p}${s.video.src}" type="video/mp4">Su navegador no puede reproducir este video. <a href="${p}${s.video.src}">Descargar el video</a>.</video>
+        <button type="button" class="vid__play" aria-label="Reproducir video">${ic('play')}</button>
+      </div>
+    </div>
   </div>
 </section>` : ''}
 
@@ -444,7 +511,7 @@ ${ctaTrabaja('../../').replace('¿Quieres ser parte de GSC Chile – Seguridad P
   return page({
     depth: 2, ruta, titulo: s.titulo, descripcion: s.descripcion, h: 'landing', body, solid: !s.foto ? false : false,
     og: 'img/og.jpg',
-    jsonld: [orgLD(), crumbLD(items), { '@context': 'https://schema.org', '@type': 'Service', name: s.nombre, description: s.descripcion, url: `${S.base}/${ruta}`, provider: { '@id': `${S.base}/#org` }, areaServed: ['Región de Arica y Parinacota', 'Región de Los Lagos'] }],
+    jsonld: [orgLD(), crumbLD(items), { '@context': 'https://schema.org', '@type': 'Service', name: s.nombre, description: s.descripcion, url: `${S.base}/${ruta}`, provider: { '@id': `${S.base}/#org` }, areaServed: { '@type': 'Country', name: 'Chile' }, serviceType: s.etiqueta }, ...(s.video ? [videoLD(s)] : [])],
   });
 }
 
@@ -453,7 +520,7 @@ function nosotros() {
   const p = '../';
   const N = D.nosotros;
   const body = () => `
-${heroFoto(p, { img: 'equipo', w: [1536, 1024, 640], alt: 'Equipo de anfitriones de GSC Chile en el acceso de un recinto de salud', pos: '50% 35%', posm: '50% 40%' })}
+${heroFoto(p, { img: 'guardia-hero', mov: 'guardia-hero-m', w: [2048, 1280, 800], wm: [920, 600], ratio: 0.4517, alt: 'Guardias de seguridad de GSC Chile con casco, chaleco y equipo de comunicación', pos: '70% 22%', posm: '50% 30%' })}
   <div class="wrap phero__body">
     ${crumbs(p, [['Inicio', '../'], ['Nosotros', '']])}
     <p class="kick kick--l"><span></span>Grupo GSC Chile</p>
@@ -469,7 +536,7 @@ ${heroFoto(p, { img: 'equipo', w: [1536, 1024, 640], alt: 'Equipo de anfitriones
       <h2 id="t-exp">Experiencia, profesionalismo y compromiso con la excelencia</h2>
       ${N.intro.map((t) => `<p>${t}</p>`).join('')}
     </div>
-    <div class="split__media rv"><div class="frame">${pic(p, 'totem', [1535, 1024, 640], '(max-width:900px) 92vw, 560px', 'Anfitriona de GSC Chile operando un tótem de atención', { w: 1535, h: 1024 })}</div></div>
+    <div class="split__media rv"><div class="frame">${pic(p, 'guardia-par', [1024, 640], '(max-width:900px) 92vw, 560px', 'Guardias de seguridad de GSC Chile con casco, chaleco y equipo de comunicación', { w: 1024, h: 683 })}</div></div>
   </div>
 </section>
 
@@ -492,6 +559,7 @@ ${heroFoto(p, { img: 'equipo', w: [1536, 1024, 640], alt: 'Equipo de anfitriones
       <ul class="chips chips--2">${N.principios.map((x) => `<li>${ic('check')}${x}</li>`).join('')}</ul>
     </div>
   </div>
+  <div class="wrap"><ul class="crew crew--sec rv">${SV[0].crew.map((g) => `<li>${pic(p, g.img, g.w, '(max-width:760px) 70vw, (max-width:1200px) 25vw, 285px', g.alt, { w: g.dim[0], h: g.dim[1] })}</li>`).join('')}</ul></div>
 </section>
 
 <section class="sec sec--paper" id="lineas" aria-labelledby="t-lin">
@@ -501,6 +569,7 @@ ${heroFoto(p, { img: 'equipo', w: [1536, 1024, 640], alt: 'Equipo de anfitriones
   </div>
 </section>
 
+${cobertura()}
 ${ctaTrabaja(p)}
 ${contactBlock(p)}`;
   return page({ depth: 1, ruta: 'nosotros/', titulo: N.titulo, descripcion: N.descripcion, h: 'landing', body, jsonld: [orgLD(), crumbLD([['Inicio', S.base + '/'], ['Nosotros', S.base + '/nosotros/']])] });
@@ -510,13 +579,13 @@ ${contactBlock(p)}`;
 function servicios() {
   const p = '../';
   const med = {
-    'guardias-de-seguridad': { img: 'equipo', w: [1024, 640], alt: 'Equipo de GSC Chile en el acceso de un recinto' },
+    'guardias-de-seguridad': { img: 'guardia-par', w: [1024, 640], alt: 'Guardias de seguridad de GSC Chile con casco, chaleco y equipo de comunicación' },
     'anfitriones-en-recintos-de-salud': { img: 'orientacion', w: [1024, 640], alt: 'Anfitrión de GSC Chile orientando a una usuaria en un recinto de salud' },
     'aerovigilancia-con-drones': { img: 'dron-acceso', w: [1024, 640], alt: 'Vista aérea del acceso a un recinto captada con dron' },
   };
   const rows = SV.map((s, i) => {
     const m = med[s.slug];
-    const media = m ? `<div class="frame">${pic(p, m.img, m.w, '(max-width:900px) 92vw, 560px', m.alt, { w: m.w[0], h: Math.round(m.w[0] * 2 / 3) })}</div>` : `<div class="emb"><img src="${p}img/${s.logo}-${s.logo === 'logo-drone' ? 445 : 480}.webp" alt="" width="320" height="320" loading="lazy" decoding="async"></div>`;
+    const media = s.cardUnsp ? `<div class="frame"><img src="${unsp(s.cardUnsp, 1024, 640)}" srcset="${unsp(s.cardUnsp, 640, 400)} 640w, ${unsp(s.cardUnsp, 1024, 640)} 1024w" sizes="(max-width:900px) 92vw, 560px" alt="Sala de capacitación con instructora y participantes" width="1024" height="640" loading="lazy" decoding="async" data-temporal="unsplash"></div>` : m ? `<div class="frame">${pic(p, m.img, m.w, '(max-width:900px) 92vw, 560px', m.alt, { w: m.w[0], h: Math.round(m.w[0] * 2 / 3) })}</div>` : `<div class="emb"><img src="${p}img/${s.logo}-${s.logo === 'logo-drone' ? 445 : 480}.webp" alt="" width="320" height="320" loading="lazy" decoding="async"></div>`;
     const pts = (s.gestion || s.puntos || []).slice(0, 4);
     return `
 <section class="sec ${i % 2 ? 'sec--paper' : ''}" aria-labelledby="t-s${i}">
@@ -547,7 +616,7 @@ ${rows}
 
 ${ctaTrabaja(p)}
 ${contactBlock(p)}`;
-  return page({ depth: 1, ruta: 'servicios/', titulo: 'Servicios | Seguridad privada, capacitación OTEC, anfitriones y drones · GSC Chile', descripcion: 'Conoce los servicios de GSC Chile: guardias de seguridad, capacitación OTEC, anfitriones en recintos de salud y aerovigilancia con drones.', h: 'landing', body, jsonld: [orgLD(), crumbLD([['Inicio', S.base + '/'], ['Servicios', S.base + '/servicios/']])] });
+  return page({ depth: 1, ruta: 'servicios/', titulo: 'Servicios de seguridad privada, drones y capacitación en todo Chile | GSC Chile', descripcion: 'Guardias de seguridad, capacitación OTEC, anfitriones en recintos de salud y aerovigilancia con drones: los servicios de GSC Chile en todo el país.', h: 'landing', body, jsonld: [orgLD(), crumbLD([['Inicio', S.base + '/'], ['Servicios', S.base + '/servicios/']])] });
 }
 
 // ---------- Trabaja con nosotros / Contacto ----------
@@ -595,8 +664,9 @@ function contacto() {
     <p class="hero__sub">Cuéntenos cómo ayudarlo. Atendemos de lunes a viernes.</p>
   </div>
 </section>
-${contactBlock(p)}`;
-  return page({ depth: 1, ruta: 'contacto/', titulo: 'Contacto | GSC Chile Seguridad Privada', descripcion: 'Contacte a GSC Chile: teléfonos, correo, WhatsApp y horario de atención. Lunes a viernes de 9:00 a 14:00 y de 15:00 a 18:00 h.', h: 'landing', body, jsonld: [orgLD(), crumbLD([['Inicio', S.base + '/'], ['Contacto', S.base + '/contacto/']])] });
+${contactBlock(p)}
+${cobertura()}`;
+  return page({ depth: 1, ruta: 'contacto/', titulo: 'Contacto | GSC Chile Seguridad Privada', descripcion: 'Contacte a GSC Chile, empresa de seguridad privada con cobertura en todo Chile. Teléfonos, correo, WhatsApp y horario de atención de lunes a viernes.', h: 'landing', body, jsonld: [orgLD(), crumbLD([['Inicio', S.base + '/'], ['Contacto', S.base + '/contacto/']])] });
 }
 
 // ---------- Escritura ----------

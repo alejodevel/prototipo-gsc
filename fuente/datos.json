@@ -19,6 +19,38 @@
  },
  "hero": [
   {
+   "img": "guardia-hero",
+   "mov": "guardia-hero-m",
+   "alt": "Guardias de seguridad de GSC Chile con casco, chaleco y equipo de comunicación",
+   "pos": "70% 40%",
+   "posM": "50% 30%",
+   "w": [
+    2048,
+    1280,
+    800
+   ],
+   "wm": [
+    920,
+    600
+   ]
+  },
+  {
+   "img": "dron-render",
+   "mov": "dron-render-m",
+   "alt": "Dron profesional de aerovigilancia con cámara térmica y multisensor",
+   "pos": "75% 50%",
+   "posM": "60% 30%",
+   "w": [
+    2048,
+    1280,
+    800
+   ],
+   "wm": [
+    860,
+    600
+   ]
+  },
+  {
    "img": "ascensor",
    "mov": "ascensor-m",
    "alt": "Anfitriona de GSC Chile orientando a una usuaria en un recinto de salud",
@@ -76,8 +108,8 @@
    "etiqueta": "Recursos humanos",
    "logo": "logo-gsc",
    "resumen": "Provisión de guardias para proteger instalaciones, controlar accesos y resguardar bienes y personas.",
-   "titulo": "Guardias de seguridad en Arica y Los Lagos | GSC Chile",
-   "descripcion": "Provisión de guardias de seguridad para proteger instalaciones, controlar accesos y resguardar bienes y personas. Personal acreditado por OS.10 de Carabineros.",
+   "titulo": "Guardias de seguridad en todo Chile | GSC Chile",
+   "descripcion": "Guardias de seguridad en todo Chile: protección de instalaciones, control de acceso y resguardo de bienes y personas. Personal acreditado por OS.10 de Carabineros.",
    "bajada": "Protección, confianza y compromiso operacional.",
    "parrafos": [
     "Con más de 17 años de experiencia, entregamos soluciones profesionales de seguridad privada mediante guardias de seguridad debidamente capacitados, orientadas a la protección de personas, instalaciones y bienes. Diseñamos servicios personalizados, adaptados a las necesidades y características operacionales de cada cliente.",
@@ -101,6 +133,87 @@
      "t": "Personal acreditado",
      "d": "Acreditaciones y seguros al día, con respaldo de OS.10 y Gobernación Marítima."
     }
+   ],
+   "card": "card-guardias",
+   "heroFoto": {
+    "img": "guardia-hero",
+    "mov": "guardia-hero-m",
+    "alt": "Guardias de seguridad de GSC Chile con casco, chaleco y equipo de comunicación",
+    "w": [
+     2048,
+     1280,
+     800
+    ],
+    "wm": [
+     920,
+     600
+    ],
+    "pos": "70% 22%",
+    "posm": "50% 30%",
+    "ratio": 0.4517
+   },
+   "foto": {
+    "img": "guardia-espalda",
+    "w": [
+     800,
+     480
+    ],
+    "alt": "Guardia de seguridad de GSC Chile comunicándose por radio",
+    "dim": [
+     1066,
+     1600
+    ],
+    "portrait": true
+   },
+   "crew": [
+    {
+     "img": "guardia-mujer",
+     "w": [
+      800,
+      480
+     ],
+     "alt": "Guardia de seguridad de GSC Chile con uniforme y casco",
+     "dim": [
+      1066,
+      1600
+     ]
+    },
+    {
+     "img": "guardia-negro",
+     "w": [
+      800,
+      480
+     ],
+     "alt": "Guardia de seguridad de GSC Chile con uniforme táctico",
+     "dim": [
+      1066,
+      1600
+     ]
+    },
+    {
+     "img": "guardia-brazos",
+     "w": [
+      800,
+      480
+     ],
+     "alt": "Guardia de seguridad de GSC Chile con chaleco de seguridad",
+     "dim": [
+      1066,
+      1600
+     ]
+    },
+    {
+     "img": "guardia-par-v",
+     "w": [
+      800,
+      480
+     ],
+     "alt": "Guardias de seguridad de GSC Chile en perfil",
+     "dim": [
+      1066,
+      1600
+     ]
+    }
    ]
   },
   {
@@ -110,7 +223,7 @@
    "logo": "logo-capacitacion",
    "resumen": "Formación y perfeccionamiento para vigilantes, guardias, porteros, nocheros y rondines. Franquicia tributaria y códigos SENCE.",
    "titulo": "Capacitación OTEC para guardias y vigilantes | GSC Chile",
-   "descripcion": "OTEC de GSC Chile: cursos para vigilantes privados, guardias, porteros, nocheros y rondines. Franquicia tributaria y códigos SENCE.",
+   "descripcion": "OTEC de GSC Chile: cursos para vigilantes, guardias, porteros, nocheros y rondines de todo el país. Franquicia tributaria, códigos SENCE y Aula Virtual.",
    "bajada": "Formamos profesionales para los nuevos desafíos de la seguridad privada.",
    "parrafos": [
     "Como Organismo Técnico de Capacitación (OTEC), desarrollamos programas de formación, perfeccionamiento y especialización dirigidos a los distintos componentes del sistema de seguridad privada. Nuestros programas fortalecen las competencias técnicas y operacionales del personal, en conformidad con la normativa legal vigente.",
@@ -134,7 +247,15 @@
      "t": "Ámbito marítimo-portuario",
      "d": "Autorizada para capacitación y prestación de servicios en seguridad privada marítimo-portuaria."
     }
-   ]
+   ],
+   "card": null,
+   "cardUnsp": "1758691736664-0b83e4f1215e",
+   "heroFoto": {
+    "unsp": "1758691736067-b309ee3ef7b9",
+    "alt": "Sala de capacitación con instructora y participantes",
+    "pos": "50% 40%",
+    "posm": "40% 40%"
+   }
   },
   {
    "slug": "anfitriones-en-recintos-de-salud",
@@ -212,7 +333,8 @@
     "alt": "Anfitrión de GSC Chile orientando a una persona en el acceso de un hospital",
     "pos": "75% 40%",
     "posm": "50% 40%"
-   }
+   },
+   "card": "card-anfitriones"
   },
   {
    "slug": "aerovigilancia-con-drones",
@@ -221,7 +343,7 @@
    "logo": "logo-drone",
    "resumen": "Aerovigilancia con drones de última generación: operación diurna y nocturna, visión térmica e inteligencia artificial.",
    "titulo": "Aerovigilancia con drones | M12 Drone Security · GSC Chile",
-   "descripcion": "Aerovigilancia con drones de GSC Chile (M12 Drone Security): operación diurna y nocturna, visión térmica e inteligencia artificial.",
+   "descripcion": "Aerovigilancia con drones en todo Chile, por GSC Chile (M12 Drone Security): operación diurna y nocturna, visión térmica e inteligencia artificial.",
    "bajada": "Tecnología avanzada al servicio de la seguridad.",
    "parrafos": [
     "Entregamos soluciones especializadas de aerovigilancia mediante drones de última generación, ampliando las capacidades de prevención, vigilancia y control.",
@@ -346,7 +468,13 @@
       1024
      ]
     }
-   ]
+   ],
+   "card": "card-drones",
+   "video": {
+    "src": "video/matrice-4t.mp4",
+    "poster": "video-poster",
+    "dur": "PT1M3S"
+   }
   }
  ],
  "certificaciones": [
@@ -425,7 +553,7 @@
  ],
  "nosotros": {
   "titulo": "Quiénes somos | Grupo GSC Chile",
-  "descripcion": "Grupo empresarial chileno con más de 17 años de experiencia en seguridad privada, capacitación, aerovigilancia con drones y servicios generales.",
+  "descripcion": "Grupo empresarial chileno con más de 17 años de experiencia en seguridad privada, capacitación, aerovigilancia con drones y servicios generales. Cobertura en todo Chile.",
   "lema": "Experiencia que respalda. Profesionalismo que genera confianza",
   "intro": [
    "Somos un grupo empresarial chileno con más de 17 años de experiencia, orientado a entregar soluciones integrales y especializadas a través de nuestras cuatro líneas de negocio: Seguridad Privada, Capacitación, Aerovigilancia mediante Drones y Servicios Generales.",
