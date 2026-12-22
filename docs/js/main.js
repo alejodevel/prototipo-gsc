@@ -113,27 +113,6 @@
     }, { passive: true });
   }
 
-  // Selector de estilo (solo prototipo): paleta y tipografía por separado
-  var est = d.getElementById('est');
-  if (est) {
-    var eb = d.getElementById('est-btn');
-    function setOpt(kind, n) {
-      if (n === '1') root.removeAttribute('data-' + kind); else root.setAttribute('data-' + kind, n);
-      try { localStorage.setItem('gsc-' + kind, n); } catch (_) {}
-      est.querySelectorAll('[data-' + kind + '-op]').forEach(function (o) { o.setAttribute('aria-pressed', o.getAttribute('data-' + kind + '-op') === n); });
-    }
-    setOpt('paleta', root.getAttribute('data-paleta') || '1');
-    setOpt('tipo', root.getAttribute('data-tipo') || '1');
-    eb.addEventListener('click', function () { var o = est.classList.toggle('is-open'); eb.setAttribute('aria-expanded', o); });
-    est.addEventListener('click', function (e) {
-      var p = e.target.closest('[data-paleta-op]'), t = e.target.closest('[data-tipo-op]');
-      if (p) setOpt('paleta', p.getAttribute('data-paleta-op'));
-      if (t) setOpt('tipo', t.getAttribute('data-tipo-op'));
-    });
-    d.addEventListener('click', function (e) { if (!est.contains(e.target)) { est.classList.remove('is-open'); eb.setAttribute('aria-expanded', 'false'); } });
-    d.addEventListener('keydown', function (e) { if (e.key === 'Escape') { est.classList.remove('is-open'); eb.focus(); } });
-  }
-
   // Formulario de postulación (maqueta)
   var fp = d.getElementById('form-postula');
   if (fp) fp.addEventListener('submit', function (e) {

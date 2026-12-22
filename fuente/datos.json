@@ -1,584 +1,631 @@
 {
- "sitio": {
-  "nombre": "GSC Chile",
-  "razon": "GSC Chile Seguridad Privada",
-  "base": "https://www.gscchile.cl",
-  "telefonos": [
-   "+56 9 5014 4679",
-   "+56 9 7797 8418"
+  "sitio": {
+    "nombre": "GSC Chile",
+    "razon": "GSC Chile Seguridad Privada",
+    "base": "https://www.gscchile.cl",
+    "telefonos": [
+      "+56 9 5014 4679",
+      "+56 9 7797 8418"
+    ],
+    "email": "info@gscchile.cl",
+    "horario": "Lunes a viernes, de 9:00 a 14:00 y de 15:00 a 18:00 h",
+    "whatsapp": "56950144679",
+    "whatsappTexto": "Hola, quisiera que me cuenten cómo pueden ayudarme.",
+    "aula": "https://aulagscchile.cl/login/index.php",
+    "plataforma": "https://gscchile.vitrac.cl/",
+    "facebook": "https://www.facebook.com/GSCChileSeguridad",
+    "instagram": "https://www.instagram.com/gsc_chile_seguridad_privada/",
+    "estudio": "https://volantincreativo.com",
+    "postular": "https://gscchile.vitrac.cl/postular/aHmC7V4xGuK11LKh1v5pQ_NeAAgjpaDU",
+    "mision": "Somos una empresa comprometida con la innovación y la excelencia en Seguridad Privada, que integra tecnología, capital humano especializado y soluciones personalizadas, promoviendo el bienestar de nuestros trabajadores y brindando servicios de calidad, confianza y eficiencia a nuestros clientes."
+  },
+  "hero": [
+    {
+      "img": "terreno-carpa",
+      "mov": "terreno-carpa-m",
+      "alt": "Guardias de seguridad de GSC Chile resguardando un evento junto al stand de la empresa",
+      "pos": "50% 45%",
+      "posM": "50% 45%",
+      "w": [
+        2048,
+        1280,
+        800
+      ],
+      "wm": [
+        900,
+        600
+      ]
+    },
+    {
+      "img": "eq-dos",
+      "mov": "eq-dos-m",
+      "alt": "Drones profesionales de aerovigilancia con cámara térmica y multisensor",
+      "pos": "62% 60%",
+      "posM": "40% 60%",
+      "w": [
+        2048,
+        1280,
+        800
+      ],
+      "wm": [
+        900,
+        600
+      ]
+    },
+    {
+      "img": "ascensor",
+      "mov": "ascensor-m",
+      "alt": "Anfitriona de GSC Chile orientando a una usuaria en un recinto de salud",
+      "pos": "70% 50%",
+      "posM": "50% 50%",
+      "w": [
+        2048,
+        1280,
+        800
+      ],
+      "wm": [
+        920,
+        600
+      ]
+    },
+    {
+      "img": "orientacion",
+      "mov": "orientacion-m",
+      "alt": "Anfitrión de GSC Chile indicando una dirección a una persona en el acceso de un hospital",
+      "pos": "75% 40%",
+      "posM": "50% 40%",
+      "w": [
+        1536,
+        1024,
+        640
+      ],
+      "wm": [
+        680,
+        480
+      ]
+    }
   ],
-  "email": "info@gscchile.cl",
-  "horario": "Lunes a viernes, de 9:00 a 14:00 y de 15:00 a 18:00 h",
-  "whatsapp": "56950144679",
-  "whatsappTexto": "Hola, quisiera que me cuenten cómo pueden ayudarme.",
-  "aula": "https://aulagscchile.cl/login/index.php",
-  "plataforma": "#",
-  "facebook": "https://www.facebook.com/GSCChileSeguridad",
-  "instagram": "https://www.instagram.com/gsc_chile_seguridad_privada/",
-  "estudio": "https://volantincreativo.com"
- },
- "hero": [
-  {
-   "img": "guardia-hero",
-   "mov": "guardia-hero-m",
-   "alt": "Guardias de seguridad de GSC Chile con casco, chaleco y equipo de comunicación",
-   "pos": "70% 40%",
-   "posM": "50% 30%",
-   "w": [
-    2048,
-    1280,
-    800
-   ],
-   "wm": [
-    920,
-    600
-   ]
-  },
-  {
-   "img": "dron-render",
-   "mov": "dron-render-m",
-   "alt": "Dron profesional de aerovigilancia con cámara térmica y multisensor",
-   "pos": "75% 50%",
-   "posM": "60% 30%",
-   "w": [
-    2048,
-    1280,
-    800
-   ],
-   "wm": [
-    860,
-    600
-   ]
-  },
-  {
-   "img": "ascensor",
-   "mov": "ascensor-m",
-   "alt": "Anfitriona de GSC Chile orientando a una usuaria en un recinto de salud",
-   "pos": "70% 50%",
-   "posM": "50% 50%",
-   "w": [
-    2048,
-    1280,
-    800
-   ],
-   "wm": [
-    920,
-    600
-   ]
-  },
-  {
-   "img": "orientacion",
-   "mov": "orientacion-m",
-   "alt": "Anfitrión de GSC Chile indicando una dirección a una persona en el acceso de un hospital",
-   "pos": "75% 40%",
-   "posM": "50% 40%",
-   "w": [
-    1536,
-    1024,
-    640
-   ],
-   "wm": [
-    680,
-    480
-   ]
-  }
- ],
- "confianza": [
-  {
-   "n": "+17",
-   "t": "Años de experiencia"
-  },
-  {
-   "n": "4",
-   "t": "Líneas de negocio: seguridad, capacitación, drones y servicios generales"
-  },
-  {
-   "n": "OS.10",
-   "t": "Personal acreditado por Carabineros de Chile"
-  },
-  {
-   "n": "SENCE",
-   "t": "Cursos con franquicia tributaria"
-  }
- ],
- "servicios": [
-  {
-   "slug": "guardias-de-seguridad",
-   "nombre": "Guardias de seguridad",
-   "etiqueta": "Recursos humanos",
-   "logo": "logo-gsc",
-   "resumen": "Provisión de guardias para proteger instalaciones, controlar accesos y resguardar bienes y personas.",
-   "titulo": "Guardias de seguridad en todo Chile | GSC Chile",
-   "descripcion": "Guardias de seguridad en todo Chile: protección de instalaciones, control de acceso y resguardo de bienes y personas. Personal acreditado por OS.10 de Carabineros.",
-   "bajada": "Protección, confianza y compromiso operacional.",
-   "parrafos": [
-    "Con más de 17 años de experiencia, entregamos soluciones profesionales de seguridad privada mediante guardias de seguridad debidamente capacitados, orientadas a la protección de personas, instalaciones y bienes. Diseñamos servicios personalizados, adaptados a las necesidades y características operacionales de cada cliente.",
-    "Integramos capital humano, tecnología, supervisión permanente y gestión preventiva de riesgos, bajo altos estándares de calidad y cumplimiento normativo, contribuyendo a la protección y continuidad operacional de las organizaciones.",
-    "El personal cuenta con acreditación del organismo fiscalizador OS.10 de Carabineros de Chile y de la Gobernación Marítima, además de las competencias acordes a las características técnicas y geográficas de la instalación a proteger. Su trabajo se ajusta a la misión encomendada, plasmada en una «Directiva de Funcionamiento» autorizada previamente por el organismo fiscalizador en materias de seguridad privada."
-   ],
-   "puntos": [
+  "confianza": [
     {
-     "t": "Protección de instalaciones",
-     "d": "Resguardo de recintos según sus características técnicas y geográficas."
+      "n": "+17",
+      "t": "Años de experiencia."
     },
     {
-     "t": "Control de acceso",
-     "d": "Registro y control de ingreso de personas y vehículos."
+      "n": "4",
+      "t": "Líneas de negocio: seguridad, capacitación, drones y servicios generales."
     },
     {
-     "t": "Bienes y personas",
-     "d": "Resguardo de los bienes y de quienes se encuentran en el interior."
-    },
-    {
-     "t": "Personal acreditado",
-     "d": "Acreditaciones y seguros al día, con respaldo de OS.10 y Gobernación Marítima."
+      "n": "SENCE",
+      "t": "Cursos con franquicia tributaria."
     }
-   ],
-   "card": "card-guardias",
-   "heroFoto": {
-    "img": "guardia-hero",
-    "mov": "guardia-hero-m",
-    "alt": "Guardias de seguridad de GSC Chile con casco, chaleco y equipo de comunicación",
-    "w": [
-     2048,
-     1280,
-     800
-    ],
-    "wm": [
-     920,
-     600
-    ],
-    "pos": "70% 22%",
-    "posm": "50% 30%",
-    "ratio": 0.4517
-   },
-   "foto": {
-    "img": "guardia-espalda",
-    "w": [
-     800,
-     480
-    ],
-    "alt": "Guardia de seguridad de GSC Chile comunicándose por radio",
-    "dim": [
-     1066,
-     1600
-    ],
-    "portrait": true
-   },
-   "crew": [
-    {
-     "img": "guardia-mujer",
-     "w": [
-      800,
-      480
-     ],
-     "alt": "Guardia de seguridad de GSC Chile con uniforme y casco",
-     "dim": [
-      1066,
-      1600
-     ]
-    },
-    {
-     "img": "guardia-negro",
-     "w": [
-      800,
-      480
-     ],
-     "alt": "Guardia de seguridad de GSC Chile con uniforme táctico",
-     "dim": [
-      1066,
-      1600
-     ]
-    },
-    {
-     "img": "guardia-brazos",
-     "w": [
-      800,
-      480
-     ],
-     "alt": "Guardia de seguridad de GSC Chile con chaleco de seguridad",
-     "dim": [
-      1066,
-      1600
-     ]
-    },
-    {
-     "img": "guardia-par-v",
-     "w": [
-      800,
-      480
-     ],
-     "alt": "Guardias de seguridad de GSC Chile en perfil",
-     "dim": [
-      1066,
-      1600
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "capacitacion-otec",
-   "nombre": "Capacitación OTEC",
-   "etiqueta": "Capacitación",
-   "logo": "logo-capacitacion",
-   "resumen": "Formación y perfeccionamiento para vigilantes, guardias, porteros, nocheros y rondines. Franquicia tributaria y códigos SENCE.",
-   "titulo": "Capacitación OTEC para guardias y vigilantes | GSC Chile",
-   "descripcion": "OTEC de GSC Chile: cursos para vigilantes, guardias, porteros, nocheros y rondines de todo el país. Franquicia tributaria, códigos SENCE y Aula Virtual.",
-   "bajada": "Formamos profesionales para los nuevos desafíos de la seguridad privada.",
-   "parrafos": [
-    "Como Organismo Técnico de Capacitación (OTEC), desarrollamos programas de formación, perfeccionamiento y especialización dirigidos a los distintos componentes del sistema de seguridad privada. Nuestros programas fortalecen las competencias técnicas y operacionales del personal, en conformidad con la normativa legal vigente.",
-    "Contamos con cursos con códigos SENCE y acceso a franquicia tributaria, facilitando a las empresas la formación de equipos altamente preparados para enfrentar las exigencias y desafíos del sector.",
-    "Los cursos están enfocados en personas interesadas en incorporarse al sistema de seguridad privada del país, o que ya forman parte de él: vigilantes privados, guardias de seguridad, porteros, nocheros, rondines y otros de similar carácter."
-   ],
-   "puntos": [
-    {
-     "t": "Franquicia tributaria",
-     "d": "Todos los cursos para empresas cuentan con códigos SENCE."
-    },
-    {
-     "t": "Aula Virtual Corporativa",
-     "d": "Plataforma para capacitar de forma permanente a los equipos."
-    },
-    {
-     "t": "Cursos a medida",
-     "d": "Como OTEC propia, levantamos y cargamos en la plataforma los cursos que un cliente requiera."
-    },
-    {
-     "t": "Ámbito marítimo-portuario",
-     "d": "Autorizada para capacitación y prestación de servicios en seguridad privada marítimo-portuaria."
-    }
-   ],
-   "card": null,
-   "cardUnsp": "1758691736664-0b83e4f1215e",
-   "heroFoto": {
-    "unsp": "1758691736067-b309ee3ef7b9",
-    "alt": "Sala de capacitación con instructora y participantes",
-    "pos": "50% 40%",
-    "posm": "40% 40%"
-   }
-  },
-  {
-   "slug": "anfitriones-en-recintos-de-salud",
-   "nombre": "Anfitriones",
-   "etiqueta": "Servicios generales",
-   "logo": "logo-servicios",
-   "foto": true,
-   "resumen": "Atención preferente, orientación e información a usuarios y funcionarios en recintos de salud.",
-   "titulo": "Servicio de anfitriones en recintos de salud | GSC Chile",
-   "descripcion": "Anfitriones de GSC Chile para hospitales y recintos de salud: orientación a usuarios, apoyo a ventanillas, control de accesos y visitas.",
-   "bajada": "Personas comprometidas con la excelencia operacional.",
-   "parrafos": [
-    "Proporcionamos soluciones especializadas de externalización de personal mediante servicios de anfitriones y auxiliares de servicio, adaptados a las necesidades de instituciones públicas y privadas. Nuestro personal está preparado para desarrollar funciones de atención, orientación, asistencia a usuarios y apoyo operacional, especialmente en instituciones de salud y otros sectores productivos.",
-    "Respaldamos nuestros servicios mediante capacitación, supervisión y gestión del desempeño, contribuyendo a mejorar la experiencia de los usuarios, la eficiencia y la calidad operacional de nuestros clientes.",
-    "En recintos de salud, el servicio de anfitriones tiene como objetivo prestar atención preferente a los usuarios que concurren diariamente al hospital. Entregan la ubicación exacta de ventanillas y especialidades, y cooperan con los funcionarios de los distintos servicios mediante la entrega de números y la separación de filas. Es un servicio transversal: su apoyo alcanza tanto a usuarios como a funcionarios, y se desarrolla en distintos puestos."
-   ],
-   "puestos": [
-    "Acceso principal",
-    "Estacionamientos",
-    "CAEs",
-    "Tótem de farmacia e imagenología",
-    "Control de visitas",
-    "Toma de muestras",
-    "Dirección",
-    "Control de funcionarios"
-   ],
-   "gestion": [
-    {
-     "t": "Supervisor de anfitriones",
-     "d": "Administra, dirige y controla a diario los recursos humanos y técnicos, y reporta a la gerencia y al administrador del contrato."
-    },
-    {
-     "t": "Medición de calidad",
-     "d": "Encuesta de satisfacción a usuarios mediante código QR, listas de chequeo y evaluaciones en terreno."
-    },
-    {
-     "t": "Capacitación permanente",
-     "d": "A través de nuestra OTEC y del Aula Virtual Corporativa, con talleres de apoyo a cargo de un psicólogo laboral."
-    },
-    {
-     "t": "Equipamiento e imagen",
-     "d": "Uniforme corporativo, credencial de identificación y equipos de radio para la comunicación del equipo."
-    }
-   ],
-   "resultados": [
-    {
-     "n": "32",
-     "t": "anfitriones y 1 supervisor en el Hospital de Puerto Montt"
-    },
-    {
-     "n": "↓",
-     "t": "Bajó considerablemente el nivel de reclamos de usuarios"
-    },
-    {
-     "n": "↑",
-     "t": "Aumentaron las felicitaciones a través de la OIRS"
-    },
-    {
-     "n": "-",
-     "t": "Modelo replicado en el Hospital de Calbuco"
-    }
-   ],
-   "heroFoto": {
-    "img": "orientacion",
-    "w": [
-     1536,
-     1024,
-     640
-    ],
-    "mov": "orientacion-m",
-    "wm": [
-     680,
-     480
-    ],
-    "alt": "Anfitrión de GSC Chile orientando a una persona en el acceso de un hospital",
-    "pos": "75% 40%",
-    "posm": "50% 40%"
-   },
-   "card": "card-anfitriones"
-  },
-  {
-   "slug": "aerovigilancia-con-drones",
-   "nombre": "Aerovigilancia con drones",
-   "etiqueta": "M12 Drone Security",
-   "logo": "logo-drone",
-   "resumen": "Aerovigilancia con drones de última generación: operación diurna y nocturna, visión térmica e inteligencia artificial.",
-   "titulo": "Aerovigilancia con drones | M12 Drone Security · GSC Chile",
-   "descripcion": "Aerovigilancia con drones en todo Chile, por GSC Chile (M12 Drone Security): operación diurna y nocturna, visión térmica e inteligencia artificial.",
-   "bajada": "Tecnología avanzada al servicio de la seguridad.",
-   "parrafos": [
-    "Entregamos soluciones especializadas de aerovigilancia mediante drones de última generación, ampliando las capacidades de prevención, vigilancia y control.",
-    "Nuestra tecnología permite realizar operaciones diurnas y nocturnas, monitorear grandes superficies, detectar amenazas y proporcionar información estratégica en tiempo real. Integramos inteligencia artificial, sistemas de visión térmica y seguimiento inteligente de objetivos, fortaleciendo la capacidad de respuesta y complementando las operaciones de seguridad terrestre.",
-    "El servicio se desarrolla bajo la marca M12 Drone Security y con el respaldo de DGAC Chile."
-   ],
-   "puntos": [
-    {
-     "t": "Día y noche",
-     "d": "Operaciones diurnas y nocturnas."
-    },
-    {
-     "t": "Grandes superficies",
-     "d": "Monitoreo de áreas extensas y detección de amenazas."
-    },
-    {
-     "t": "Visión térmica e IA",
-     "d": "Sistemas de visión térmica, inteligencia artificial y seguimiento inteligente de objetivos."
-    },
-    {
-     "t": "Información en tiempo real",
-     "d": "Datos estratégicos para fortalecer la capacidad de respuesta, con respaldo de DGAC Chile."
-    }
-   ],
-   "heroFoto": {
-    "img": "dron-hero",
-    "w": [
-     2048,
-     1280,
-     800
-    ],
-    "mov": "dron-hero-m",
-    "wm": [
-     900,
-     600
-    ],
-    "alt": "Vista aérea de una planta industrial captada con dron",
-    "pos": "50% 55%",
-    "posm": "50% 50%"
-   },
-   "mosaico": [
-    {
-     "img": "dron-acceso",
-     "alt": "Vista aérea del acceso a un recinto de eventos con flujo de personas captada con dron",
-     "dim": [
-      1536,
-      1152
-     ],
-     "k": "a"
-    },
-    {
-     "img": "dron-ruta",
-     "alt": "Vista aérea de una ruta con señalética y control de tránsito captada con dron",
-     "dim": [
-      1536,
-      1152
-     ],
-     "k": "b"
-    },
-    {
-     "img": "dron-obra",
-     "alt": "Vista aérea cenital de una obra de construcción captada con dron",
-     "dim": [
-      1536,
-      1024
-     ],
-     "k": "c"
-    },
-    {
-     "img": "dron-via",
-     "alt": "Vista aérea de una vía y un recinto con control de accesos captada con dron",
-     "dim": [
-      1536,
-      1152
-     ],
-     "k": "d"
-    },
-    {
-     "img": "dron-recinto",
-     "alt": "Vista aérea de un recinto de eventos y sus estacionamientos captada con dron",
-     "dim": [
-      1536,
-      1152
-     ],
-     "k": "e"
-    }
-   ],
-   "equipos": [
-    {
-     "img": "eq-plano",
-     "w": [
-      1280,
-      800
-     ],
-     "alt": "Dron profesional con cámara de sensores múltiples",
-     "dim": [
-      1280,
-      853
-     ]
-    },
-    {
-     "img": "eq-frente",
-     "w": [
-      1024,
-      640
-     ],
-     "alt": "Detalle de la cámara multisensor de un dron profesional",
-     "dim": [
-      1024,
-      1024
-     ]
-    },
-    {
-     "img": "eq-vuelo",
-     "w": [
-      1024,
-      640
-     ],
-     "alt": "Dron en vuelo durante una operación al atardecer",
-     "dim": [
-      1024,
-      1024
-     ]
-    }
-   ],
-   "card": "card-drones",
-   "video": {
-    "src": "video/matrice-4t.mp4",
-    "poster": "video-poster",
-    "dur": "PT1M3S"
-   }
-  }
- ],
- "certificaciones": [
-  {
-   "img": "cert-nch2728",
-   "t": "NCh 2728"
-  },
-  {
-   "img": "cert-dgac",
-   "t": "Aerovigilancia con drones"
-  },
-  {
-   "img": "cert-os10",
-   "t": "OS.10 de Carabineros de Chile"
-  },
-  {
-   "img": "cert-armada",
-   "t": "Guardias de seguridad marítimo-portuario"
-  },
-  {
-   "img": "cert-spd",
-   "t": "Subsecretaría de Prevención del Delito"
-  }
- ],
- "clientes": [
-  {
-   "n": "Constructora Salfa",
-   "img": "cliente-salfa",
-   "f": "cliente-salfa.jpg"
-  },
-  {
-   "n": "D&C",
-   "img": "cliente-dyc",
-   "f": "cliente-dyc.png"
-  },
-  {
-   "n": "DE Capital",
-   "img": "cliente-decapital",
-   "f": "cliente-decapital.jpeg"
-  },
-  {
-   "n": "Tritec",
-   "img": "cliente-tritec",
-   "f": "cliente-tritec.jpeg"
-  },
-  {
-   "n": "IST",
-   "img": "cliente-ist",
-   "f": "cliente-ist.jpeg"
-  },
-  {
-   "n": "Universidad de Los Lagos",
-   "img": "cliente-ulagos",
-   "f": "cliente-ulagos.png"
-  },
-  {
-   "n": "Agrícola del Norte S.A.",
-   "img": "cliente-agricola-norte",
-   "f": "cliente-agricola-norte.jpeg"
-  },
-  {
-   "n": "Corteva",
-   "img": "cliente-corteva",
-   "f": "cliente-corteva.png"
-  },
-  {
-   "n": "Soprodi S.A.",
-   "img": "cliente-soprodi",
-   "f": "cliente-soprodi.jpeg"
-  },
-  {
-   "n": "Gestora Mas Hogar",
-   "img": "cliente-mashogar",
-   "f": "cliente-mashogar.jpeg"
-  }
- ],
- "nosotros": {
-  "titulo": "Quiénes somos | Grupo GSC Chile",
-  "descripcion": "Grupo empresarial chileno con más de 17 años de experiencia en seguridad privada, capacitación, aerovigilancia con drones y servicios generales. Cobertura en todo Chile.",
-  "lema": "Experiencia que respalda. Profesionalismo que genera confianza",
-  "intro": [
-   "Somos un grupo empresarial chileno con más de 17 años de experiencia, orientado a entregar soluciones integrales y especializadas a través de nuestras cuatro líneas de negocio: Seguridad Privada, Capacitación, Aerovigilancia mediante Drones y Servicios Generales.",
-   "Desarrollamos nuestras actividades bajo estrictos estándares de calidad, responsabilidad y cumplimiento normativo, respetando las disposiciones establecidas por los distintos organismos que regulan y fiscalizan nuestras actividades.",
-   "Mantenemos vigentes nuestras autorizaciones, certificaciones y acreditaciones exigibles, respaldando la legalidad, formalidad y confiabilidad de nuestros servicios."
   ],
-  "organismos": [
-   "Subsecretaría de Prevención del Delito (SPD)",
-   "OS10 de Carabineros de Chile",
-   "Servicio Nacional de Capacitación y Empleo (SENCE)",
-   "Dirección General de Aeronáutica Civil (DGAC)",
-   "Dirección del Trabajo (DT)"
+  "servicios": [
+    {
+      "slug": "guardias-de-seguridad",
+      "nombre": "Guardias de seguridad",
+      "etiqueta": "Recursos humanos",
+      "logo": "logo-gsc",
+      "resumen": "Servicios de seguridad privada con personal acreditado y especializado en la protección de personas, bienes e instalaciones, adaptados a las necesidades de cada cliente.",
+      "titulo": "Guardias de seguridad | GSC Chile",
+      "descripcion": "Guardias de seguridad acreditados y especializados en la protección de personas, bienes e instalaciones, con más de 17 años de experiencia.",
+      "bajada": "Protección, confianza y compromiso operacional.",
+      "parrafos": [
+        "Con más de 17 años de experiencia, entregamos soluciones profesionales de seguridad privada mediante guardias de seguridad debidamente capacitados, orientadas a la protección de personas, instalaciones y bienes. Diseñamos servicios personalizados, adaptados a las necesidades y características operacionales de cada cliente.",
+        "Integramos capital humano, tecnología, supervisión permanente y gestión preventiva de riesgos, bajo altos estándares de calidad y cumplimiento normativo, contribuyendo a la protección y continuidad operacional de las organizaciones.",
+        "El personal cuenta con acreditación del organismo fiscalizador OS.10 de Carabineros de Chile y de la Gobernación Marítima, además de las competencias acordes a las características técnicas y geográficas de la instalación a proteger. Su trabajo se ajusta a la misión encomendada, plasmada en una «Directiva de Funcionamiento» autorizada previamente por el organismo fiscalizador en materias de seguridad privada."
+      ],
+      "puntos": [
+        {
+          "t": "Experiencia y profesionalismo",
+          "d": "Más de 17 años de experiencia brindando servicios de seguridad privada, orientados a la protección de personas, bienes, servicios e instalaciones."
+        },
+        {
+          "t": "Personal capacitado y acreditado",
+          "d": "Guardias de seguridad con acreditaciones y competencias profesionales acordes a las exigencias de cada instalación y las autoridades fiscalizadoras."
+        },
+        {
+          "t": "Soluciones personalizadas",
+          "d": "Diseñamos servicios adaptados a las necesidades, características operacionales y condiciones de riesgo de cada cliente, apegados a la normativa vigente."
+        },
+        {
+          "t": "Tecnología y supervisión permanente",
+          "d": "Integramos tecnología, supervisión operacional y gestión preventiva de riesgos, bajo estándares de calidad y cumplimiento normativo."
+        }
+      ],
+      "card": "card-guardias",
+      "heroFoto": {
+        "img": "terreno-estadio",
+        "mov": "terreno-estadio-m",
+        "alt": "Guardias de seguridad de GSC Chile recorriendo un evento masivo en un estadio",
+        "w": [
+          2048,
+          1280,
+          800
+        ],
+        "wm": [
+          910,
+          600
+        ],
+        "pos": "60% 45%",
+        "posm": "50% 40%"
+      },
+      "foto": {
+        "img": "guardia-espalda",
+        "w": [
+          800,
+          480
+        ],
+        "alt": "Guardia de seguridad de GSC Chile comunicándose por radio",
+        "dim": [
+          1365,
+          2048
+        ],
+        "portrait": true
+      },
+      "pregunta": "¿Necesita guardias de seguridad?",
+      "media": {
+        "img": "terreno-control",
+        "w": [
+          1024,
+          640
+        ],
+        "alt": "Guardias de seguridad de GSC Chile en un control de acceso"
+      }
+    },
+    {
+      "slug": "capacitacion",
+      "nombre": "Capacitación",
+      "etiqueta": "Capacitación",
+      "logo": "logo-capacitacion",
+      "resumen": "Formación, perfeccionamiento y especialización de los componentes del sistema de seguridad privada, con programas orientados al desarrollo de competencias profesionales.",
+      "titulo": "Capacitación en seguridad privada | GSC Chile",
+      "descripcion": "Formación, perfeccionamiento y especialización para los componentes del sistema de seguridad privada. Cursos con franquicia tributaria SENCE.",
+      "bajada": "Formamos profesionales para los nuevos desafíos de la seguridad privada.",
+      "parrafos": [
+        "Como Organismo Técnico de Capacitación (OTEC), desarrollamos programas de formación, perfeccionamiento y especialización dirigidos a los distintos componentes del sistema de seguridad privada. Nuestros programas fortalecen las competencias técnicas y operacionales del personal, en conformidad con la normativa legal vigente.",
+        "Contamos con cursos con códigos SENCE y acceso a franquicia tributaria, facilitando a las empresas la formación de equipos altamente preparados para enfrentar las exigencias y desafíos del sector.",
+        "Los cursos están enfocados en personas interesadas en incorporarse al sistema de seguridad privada del país, o que ya forman parte de él: vigilantes privados, guardias de seguridad, porteros, nocheros, rondines y otros de similar carácter."
+      ],
+      "puntos": [
+        {
+          "t": "Formación y especialización",
+          "d": "Programas de formación, perfeccionamiento y especialización para los distintos componentes del sistema de seguridad privada."
+        },
+        {
+          "t": "Desarrollo de competencias",
+          "d": "Fortalecemos las capacidades técnicas y operacionales del personal para enfrentar las exigencias del sector."
+        },
+        {
+          "t": "Franquicia tributaria",
+          "d": "Contamos con cursos que facilitan a las empresas el acceso a los beneficios tributarios asociados a la capacitación."
+        },
+        {
+          "t": "Cumplimiento normativo",
+          "d": "Programas de capacitación desarrollados en conformidad con la normativa legal vigente en materia de seguridad privada."
+        }
+      ],
+      "card": "card-capacitacion",
+      "heroFoto": {
+        "img": "cap-banner",
+        "mov": "cap-banner-m",
+        "alt": "Sala de capacitación de GSC Chile con material del curso y guardia de seguridad",
+        "w": [
+          1918,
+          1280,
+          800
+        ],
+        "wm": [
+          600
+        ],
+        "pos": "70% 50%",
+        "posm": "50% 40%",
+        "ratio": 0.42752867570385816,
+        "fuerte": true
+      },
+      "pregunta": "¿Necesita capacitar a su equipo?",
+      "media": {
+        "img": "cap-banner-32",
+        "w": [
+          1024,
+          640
+        ],
+        "alt": "Sala de capacitación de GSC Chile con material del curso"
+      }
+    },
+    {
+      "slug": "anfitriones-hospitalarios",
+      "nombre": "Anfitriones hospitalarios",
+      "etiqueta": "Servicios generales",
+      "logo": "logo-servicios",
+      "foto": true,
+      "resumen": "Servicios especializados de atención, orientación y asistencia a usuarios y funcionarios en recintos de salud, promoviendo una experiencia cercana, eficiente y humanizada.",
+      "titulo": "Anfitriones hospitalarios | GSC Chile",
+      "descripcion": "Anfitriones hospitalarios de GSC Chile: atención, orientación y asistencia a usuarios y funcionarios en recintos de salud.",
+      "bajada": "Personas comprometidas con la excelencia operacional.",
+      "parrafos": [
+        "Proporcionamos soluciones especializadas de externalización de personal mediante servicios de anfitriones y auxiliares de servicio, adaptados a las necesidades de instituciones públicas y privadas. Nuestro personal está preparado para desarrollar funciones de atención, orientación, asistencia a usuarios y apoyo operacional, especialmente en instituciones de salud y otros sectores productivos.",
+        "Respaldamos nuestros servicios mediante capacitación, supervisión y gestión del desempeño, contribuyendo a mejorar la experiencia de los usuarios, la eficiencia y la calidad operacional de nuestros clientes.",
+        "En recintos de salud, el servicio de anfitriones tiene como objetivo prestar atención preferente a los usuarios que concurren diariamente al hospital. Entregan la ubicación exacta de ventanillas y especialidades, y cooperan con los funcionarios de los distintos servicios mediante la entrega de números y la separación de filas. Es un servicio transversal: su apoyo alcanza tanto a usuarios como a funcionarios, y se desarrolla en distintos puestos."
+      ],
+      "resultados": [
+        {
+          "n": "32",
+          "t": "anfitriones y 1 supervisor en el Hospital de Puerto Montt."
+        },
+        {
+          "n": "↓",
+          "t": "Considerable baja en los niveles de reclamos de los usuarios."
+        },
+        {
+          "n": "↑",
+          "t": "Aumento de felicitaciones a través de OIRS."
+        },
+        {
+          "n": "-",
+          "t": "Modelo replicado en el Hospital de Calbuco."
+        }
+      ],
+      "heroFoto": {
+        "img": "orientacion",
+        "w": [
+          1536,
+          1024,
+          640
+        ],
+        "mov": "orientacion-m",
+        "wm": [
+          680,
+          480
+        ],
+        "alt": "Anfitrión de GSC Chile orientando a una persona en el acceso de un hospital",
+        "pos": "75% 40%",
+        "posm": "50% 40%"
+      },
+      "card": "card-anfitriones",
+      "pregunta": "¿Necesita anfitriones hospitalarios?",
+      "puntos": [
+        {
+          "t": "Externalización de personal especializado",
+          "d": "Servicios de anfitriones y auxiliares de servicio, adaptados a las necesidades de instituciones públicas y privadas."
+        },
+        {
+          "t": "Atención y orientación de usuarios",
+          "d": "Personal capacitado para brindar atención preferente, información y asistencia, promoviendo una experiencia cercana y humanizada."
+        },
+        {
+          "t": "Apoyo y eficiencia operacional",
+          "d": "Colaboramos con los funcionarios en la gestión de flujos de atención, organización de filas y orientación de usuarios."
+        },
+        {
+          "t": "Capacitación y supervisión permanente",
+          "d": "Fortalecemos la calidad del servicio mediante capacitación, supervisión y gestión continua del desempeño de nuestro personal."
+        }
+      ],
+      "media": {
+        "img": "orientacion",
+        "w": [
+          1024,
+          640
+        ],
+        "alt": "Anfitrión de GSC Chile orientando a una usuaria en un recinto de salud"
+      }
+    },
+    {
+      "slug": "aerovigilancia-con-drones",
+      "nombre": "Aerovigilancia con drones",
+      "etiqueta": "M12 Drone Security",
+      "logo": "logo-drone",
+      "resumen": "Soluciones de seguridad aérea mediante drones de última generación, con capacidad de operación diurna y nocturna, visión térmica e inteligencia artificial.",
+      "titulo": "Aerovigilancia con drones | M12 Drone Security · GSC Chile",
+      "descripcion": "Aerovigilancia con drones de GSC Chile (M12 Drone Security): operación diurna y nocturna, visión térmica e inteligencia artificial, conforme a la DGAC.",
+      "bajada": "Tecnología avanzada al servicio de la seguridad.",
+      "parrafos": [
+        "Entregamos soluciones especializadas de aerovigilancia mediante drones de última generación, ampliando las capacidades de prevención, vigilancia y control.",
+        "Nuestra tecnología permite realizar operaciones diurnas y nocturnas, monitorear grandes superficies, detectar amenazas y proporcionar información estratégica en tiempo real. Integramos inteligencia artificial, sistemas de visión térmica y seguimiento inteligente de objetivos, fortaleciendo la capacidad de respuesta y complementando las operaciones de seguridad terrestre.",
+        "El servicio se desarrolla bajo la marca M12 Drone Security y con el respaldo de DGAC Chile."
+      ],
+      "puntos": [
+        {
+          "t": "Tecnología de última generación",
+          "d": "Drones equipados con inteligencia artificial, visión térmica y sistemas de seguimiento inteligente de objetivos."
+        },
+        {
+          "t": "Operaciones diurnas y nocturnas",
+          "d": "Capacidad de vigilancia y monitoreo de grandes superficies, tanto de día como de noche."
+        },
+        {
+          "t": "Prevención y respuesta en tiempo real",
+          "d": "Detección de amenazas y entrega de información estratégica, complementando las operaciones de seguridad terrestre."
+        },
+        {
+          "t": "Profesionalismo y cumplimiento aeronáutico",
+          "d": "Operaciones especializadas bajo la marca M12 Drone Security, conforme a las exigencias de la Dirección General de Aeronáutica Civil (DGAC) de Chile."
+        }
+      ],
+      "heroFoto": {
+        "img": "dron-noche",
+        "mov": "dron-noche-m",
+        "alt": "Vista aérea nocturna de una feria masiva captada con dron",
+        "w": [
+          2048,
+          1280,
+          800
+        ],
+        "wm": [
+          900,
+          600
+        ],
+        "pos": "50% 50%",
+        "posm": "50% 50%",
+        "ratio": 0.75
+      },
+      "card": "card-drones",
+      "pregunta": "¿Necesita aerovigilancia con drones?",
+      "foto": {
+        "img": "eq-vuelo-solar",
+        "w": [
+          1024,
+          640
+        ],
+        "alt": "Dron de aerovigilancia en vuelo sobre una planta solar",
+        "dim": [
+          1024,
+          1024
+        ]
+      },
+      "media": {
+        "img": "dron-acceso",
+        "w": [
+          1024,
+          640
+        ],
+        "alt": "Vista aérea del acceso a un recinto captada con dron"
+      },
+      "mosaico": [
+        {
+          "img": "dron-acceso",
+          "alt": "Vista aérea del acceso a un recinto de eventos con flujo de personas captada con dron",
+          "dim": [
+            1536,
+            1152
+          ],
+          "k": "a"
+        },
+        {
+          "img": "dron-ciudad",
+          "alt": "Vista aérea de un barrio residencial y una avenida captada con dron",
+          "dim": [
+            1536,
+            1152
+          ],
+          "k": "b"
+        },
+        {
+          "img": "dron-obra",
+          "alt": "Vista aérea cenital de una obra de construcción captada con dron",
+          "dim": [
+            1536,
+            1024
+          ],
+          "k": "c"
+        },
+        {
+          "img": "dron-edificios",
+          "alt": "Vista aérea de edificios y calles de la ciudad captada con dron",
+          "dim": [
+            1536,
+            1024
+          ],
+          "k": "d"
+        },
+        {
+          "img": "dron-recinto",
+          "alt": "Vista aérea de un recinto de eventos y sus estacionamientos captada con dron",
+          "dim": [
+            1536,
+            1152
+          ],
+          "k": "e"
+        }
+      ],
+      "equipos": [
+        {
+          "img": "eq-dos",
+          "w": [
+            1280,
+            800
+          ],
+          "alt": "Dos drones DJI Matrice 4 de aerovigilancia con cámara multisensor",
+          "dim": [
+            1280,
+            738
+          ],
+          "k": "a"
+        },
+        {
+          "img": "eq-frente",
+          "w": [
+            1024,
+            640
+          ],
+          "alt": "Detalle de la cámara multisensor de un dron profesional",
+          "dim": [
+            1024,
+            1024
+          ],
+          "k": "b"
+        },
+        {
+          "img": "eq-control",
+          "w": [
+            1024,
+            640
+          ],
+          "alt": "Control remoto con pantalla para la operación de drones DJI",
+          "dim": [
+            1024,
+            1024
+          ],
+          "k": "c"
+        },
+        {
+          "img": "eq-vuelo-solar",
+          "w": [
+            1024,
+            640
+          ],
+          "alt": "Dron DJI Matrice 4TD en vuelo sobre un parque solar",
+          "dim": [
+            1024,
+            1024
+          ],
+          "k": "d"
+        },
+        {
+          "img": "eq-vuelo",
+          "w": [
+            1024,
+            640
+          ],
+          "alt": "Dron DJI Matrice 4T en vuelo durante una operación nocturna",
+          "dim": [
+            1024,
+            1024
+          ],
+          "k": "e"
+        },
+        {
+          "img": "eq-matrice",
+          "w": [
+            1280,
+            800
+          ],
+          "alt": "Dron DJI Matrice 4TD en vuelo al atardecer",
+          "dim": [
+            1280,
+            720
+          ],
+          "k": "f"
+        }
+      ],
+      "video": {
+        "src": "video/matrice-4t.mp4",
+        "poster": "video-poster",
+        "dur": "PT1M3S"
+      }
+    }
   ],
-  "equipo": [
-   "Contamos con un equipo directivo, administrativo, técnico y operacional altamente comprometido, cuya preparación profesional nos permite responder de manera eficiente a las necesidades y desafíos de nuestros clientes.",
-   "En Grupo GSC Chile entendemos que cada cliente tiene necesidades diferentes. Por ello, desarrollamos soluciones personalizadas, integrando capital humano, tecnología y capacidad de gestión para contribuir a la seguridad, eficiencia y continuidad operacional de las organizaciones que depositan su confianza en nosotros."
+  "certificaciones": [
+    {
+      "img": "cert-nch2728",
+      "t": "Norma Chilena 2728"
+    },
+    {
+      "img": "cert-dgac",
+      "t": "Operador Aéreo AOC Nro. 1999"
+    },
+    {
+      "img": "cert-os10",
+      "t": "OS.10 de Carabineros de Chile"
+    },
+    {
+      "img": "cert-armada",
+      "t": "Guardias de seguridad marítimo-portuario"
+    },
+    {
+      "img": "cert-spd",
+      "t": "Subsecretaría de Prevención del Delito"
+    },
+    {
+      "img": "cert-sence",
+      "t": "Franquicia Tributaria SENCE"
+    }
   ],
-  "principios": [
-   "Honestidad",
-   "Honorabilidad",
-   "Profesionalismo",
-   "Transparencia",
-   "Innovación",
-   "Mejora continua"
-  ],
-  "principios_txt": "Nuestra gestión se sustenta en estos principios, que nos permiten construir relaciones comerciales sólidas y duraderas."
- }
+  "clientes": [
+    {
+      "n": "Constructora Salfa",
+      "img": "cliente-salfa",
+      "f": "cliente-salfa.jpg"
+    },
+    {
+      "n": "D&C",
+      "img": "cliente-dyc",
+      "f": "cliente-dyc.png"
+    },
+    {
+      "n": "DE Capital",
+      "img": "cliente-decapital",
+      "f": "cliente-decapital.jpeg"
+    },
+    {
+      "n": "Tritec",
+      "img": "cliente-tritec",
+      "f": "cliente-tritec.jpeg"
+    },
+    {
+      "n": "IST",
+      "img": "cliente-ist",
+      "f": "cliente-ist.jpeg"
+    },
+    {
+      "n": "Universidad de Los Lagos",
+      "img": "cliente-ulagos",
+      "f": "cliente-ulagos.png"
+    },
+    {
+      "n": "Agrícola del Norte S.A.",
+      "img": "cliente-agricola-norte",
+      "f": "cliente-agricola-norte.jpeg"
+    },
+    {
+      "n": "Corteva",
+      "img": "cliente-corteva",
+      "f": "cliente-corteva.png"
+    },
+    {
+      "n": "Soprodi S.A.",
+      "img": "cliente-soprodi",
+      "f": "cliente-soprodi.jpeg"
+    },
+    {
+      "n": "Gestora Mas Hogar",
+      "img": "cliente-mashogar",
+      "f": "cliente-mashogar.jpeg"
+    },
+    {
+      "n": "Hospital Puerto Montt",
+      "img": "cliente-hpm",
+      "f": "cliente-hpm.png"
+    },
+    {
+      "n": "Hospital de Calbuco",
+      "img": "cliente-calbuco",
+      "f": "cliente-calbuco.jpg"
+    },
+    {
+      "n": "Universidad Santo Tomás",
+      "img": "cliente-ust",
+      "f": "cliente-ust.png"
+    },
+    {
+      "n": "Corporación Municipal Costa Chinchorro",
+      "img": "cliente-ccc",
+      "f": "cliente-ccc.png"
+    },
+    {
+      "n": "Municipalidad de Arica",
+      "img": "cliente-arica",
+      "f": "cliente-arica.png"
+    },
+    {
+      "n": "Municipalidad de Camarones",
+      "img": "cliente-camarones",
+      "f": "cliente-camarones.jpeg"
+    },
+    {
+      "n": "Pharmaq Analytiq",
+      "img": "cliente-pharmaq",
+      "f": "cliente-pharmaq.png"
+    }
+  ]
 }

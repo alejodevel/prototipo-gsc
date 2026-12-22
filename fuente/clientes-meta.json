@@ -38,5 +38,33 @@
  "cliente-mashogar": {
   "w": 234,
   "h": 94
+ },
+ "cliente-hpm": {
+  "w": 112,
+  "h": 112
+ },
+ "cliente-calbuco": {
+  "w": 150,
+  "h": 112
+ },
+ "cliente-ust": {
+  "w": 86,
+  "h": 112
+ },
+ "cliente-ccc": {
+  "w": 260,
+  "h": 67
+ },
+ "cliente-arica": {
+  "w": 103,
+  "h": 112
+ },
+ "cliente-camarones": {
+  "w": 112,
+  "h": 112
+ },
+ "cliente-pharmaq": {
+  "w": 260,
+  "h": 94
  }
 }

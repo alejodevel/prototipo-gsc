@@ -1,61 +1,75 @@
 // Genera las variantes WebP en docs/img desde fuente/origen (nunca amplía sobre la resolución nativa)
+// Fotos «ap-*»: material aprobado por el cliente (carpeta CORRECCIONES WEB DIC2026).
 const sharp = require('sharp');
 const fs = require('fs');
 const path = require('path');
 const O = path.join(__dirname, 'origen');
 const D = path.join(__dirname, '..', 'docs', 'img');
+fs.rmSync(D, { recursive: true, force: true });
 fs.mkdirSync(D, { recursive: true });
 
 // nombre, archivo, recorte opcional {left,top,width,height}, anchos, calidad
 const lista = [
+  // Carrusel del inicio
+  ['eq-dos', 'ap-eq-dos.png', null, [2048, 1280, 800], 72],
+  ['eq-dos-m', 'ap-eq-dos.png', { left: 1550, top: 0, width: 1650, height: 2420 }, [900, 600], 72],
   ['ascensor', 'foto-ascensor.jpg', null, [2048, 1280, 800], 74],
   ['ascensor-m', 'foto-ascensor.jpg', { left: 640, top: 0, width: 920, height: 1365 }, [920, 600], 74],
   ['orientacion', 'foto-orientacion.png', null, [1536, 1024, 640], 76],
   ['orientacion-m', 'foto-orientacion.png', { left: 560, top: 0, width: 680, height: 1024 }, [680, 480], 76],
-  ['espalda', 'foto-espalda.jpg', null, [2048, 1280, 800], 74],
-  ['espalda-m', 'foto-espalda.jpg', { left: 880, top: 0, width: 920, height: 1365 }, [920, 600], 74],
+  // Banners de las páginas de servicio y contacto
+  ['terreno-estadio', 'ap-terreno-estadio.png', null, [2048, 1280, 800], 74],
+  ['terreno-estadio-m', 'ap-terreno-estadio.png', { left: 760, top: 0, width: 910, height: 1365 }, [910, 600], 74],
+  ['cap-banner', 'ap-banner-capacitacion.png', null, [1918, 1280, 800], 76],
+  ['cap-banner-m', 'ap-banner-capacitacion.png', { left: 1260, top: 0, width: 600, height: 820 }, [600], 78],
+  ['dron-noche', 'ap-dron-noche.png', null, [2048, 1280, 800], 72],
+  ['dron-noche-m', 'ap-dron-noche.png', { left: 900, top: 0, width: 2016, height: 3024 }, [900, 600], 72],
+  ['terreno-carpa', 'ap-terreno-carpa.png', null, [2048, 1280, 800], 74],
+  ['terreno-carpa-m', 'ap-terreno-carpa.png', { left: 560, top: 0, width: 1060, height: 1365 }, [900, 600], 74],
+  ['terreno-stand', 'ap-terreno-stand.png', null, [2048, 1280, 800], 74],
+  ['terreno-stand-m', 'ap-terreno-stand.png', { left: 900, top: 0, width: 910, height: 1365 }, [910, 600], 74],
+  // Fotos de contenido
+  ['guardia-pareja', 'ap-gsc40-pareja.jpg', null, [800, 480], 78],
+  ['guardia-radio', 'ap-gsc12-radio.jpg', { left: 0, top: 60, width: 1365, height: 819 }, [800, 480], 78],
+  ['guardia-espalda', 'ap-gsc34-espalda.jpg', null, [800, 480], 78],
+  ['eq-vuelo-solar', 'ap-eq-vuelo-solar.jpg', null, [1280, 1024, 640], 78],
   ['equipo', 'foto-equipo.png', null, [1536, 1024, 640], 76],
   ['totem', 'foto-totem.png', null, [1535, 1024, 640], 76],
-  ['dron-hero', 'foto-dron-planta.jpg', null, [2048, 1280, 800], 72],
-  ['dron-hero-m', 'foto-dron-planta.jpg', { left: 930, top: 320, width: 900, height: 1350 }, [900, 600], 72],
-  ['dron-obra', 'foto-dron-obra.jpg', null, [1536, 1024, 640], 74],
-  ['dron-via', 'foto-dron-via.jpg', null, [1536, 1024, 640], 74],
-  ['dron-acceso', 'foto-dron-acceso.jpg', null, [1536, 1024, 640], 74],
-  ['dron-recinto', 'foto-dron-recinto.jpg', null, [1536, 1024, 640], 74],
-  ['dron-ruta', 'foto-dron-ruta.jpg', null, [1536, 1024, 640], 74],
-  ['eq-dos', 'eq-m4-dos.jpg', null, [2048, 1280, 800], 72],
-  ['eq-plano', 'eq-m4-plano.jpg', null, [1280, 800], 76],
-  ['eq-frente', 'eq-m4-frente.jpg', null, [1024, 640], 78],
-  ['eq-vuelo', 'eq-m4-vuelo.jpg', null, [1024, 640], 78],
-  ['dron-render', 'foto-dron-hero.jpg', null, [2048, 1280, 800], 74],
-  ['dron-render-m', 'foto-dron-hero-m.jpg', null, [860, 600], 78],
-  ['guardia-hero', 'foto-guardia-hero.jpg', null, [2048, 1280, 800], 74],
-  ['guardia-hero-m', 'foto-guardia-par-v.jpg', null, [920, 600], 76],
-  ['guardia-par', 'foto-guardia-par.jpg', null, [1024, 640], 78],
-  ['guardia-par-v', 'foto-guardia-par-v.jpg', null, [800, 480], 78],
-  ['guardia-espalda', 'foto-guardia-espalda.jpg', null, [800, 480], 78],
-  ['guardia-negro', 'foto-guardia-negro.jpg', null, [800, 480], 78],
-  ['guardia-mujer', 'foto-guardia-mujer.jpg', null, [800, 480], 78],
-  ['guardia-brazos', 'foto-guardia-brazos.jpg', { left: 240, top: 0, width: 826, height: 1240 }, [800, 480], 78],
-  ['card-guardias', 'foto-guardia-par.jpg', { left: 0, top: 40, width: 1600, height: 1000 }, [800, 480], 76],
+  ['terreno-control', 'ap-terreno-control.png', null, [1024, 640], 76],
+  ['cap-banner-32', 'ap-banner-capacitacion.png', { left: 280, top: 0, width: 1230, height: 820 }, [1024, 640], 76],
+  ['trabaja', 'ap-trabaja.png', null, [800, 480], 78],
+  ['dron-acceso', 'ap-dron-acceso.jpg', null, [1536, 1024, 640], 74],
+  ['dron-obra', 'ap-dron-obra.jpg', null, [1536, 1024, 640], 74],
+  ['dron-ciudad', 'ap-dron-ciudad.jpg', null, [1536, 1024, 640], 74],
+  ['dron-edificios', 'ap-dron-edificios.jpg', null, [2048, 1536, 1280, 1024, 800, 640], 72],
+  ['dron-recinto', 'ap-dron-recinto.jpg', null, [1536, 1024, 640], 74],
+  // Drones de última generación y video
+  ['eq-matrice', 'ap-eq-matrice4td.png', null, [1280, 800], 78],
+  ['eq-frente', 'ap-eq-frente.jpg', null, [1024, 640], 78],
+  ['eq-control', 'ap-eq-control.jpg', null, [1024, 640], 78],
+  ['eq-vuelo', 'ap-eq-vuelo.webp', null, [1024, 640], 80],
+  ['video-poster', 'video-poster.jpg', null, [848, 480], 80],
+  // Tarjetas de servicio
+  ['card-guardias', 'ap-gsc40-pareja.jpg', { left: 0, top: 150, width: 1365, height: 853 }, [800, 480], 76],
+  ['card-capacitacion', 'ap-banner-capacitacion.png', { left: 300, top: 0, width: 1312, height: 820 }, [800, 480], 76],
   ['card-anfitriones', 'foto-orientacion.png', { left: 0, top: 0, width: 1536, height: 960 }, [800, 480], 76],
   ['card-drones', 'eq-m4-vuelo.jpg', { left: 0, top: 90, width: 1024, height: 640 }, [800, 480], 78],
-  ['video-poster', 'video-poster.jpg', null, [848, 480], 80],
-  ['logo-gsc', 'logo-gsc.png', null, [480, 192, 96], 88],
-  ['logo-capacitacion', 'logo-capacitacion.png', null, [480, 240], 88],
-  ['logo-servicios', 'logo-servicios.png', null, [480, 240], 88],
-  ['logo-drone', 'logo-drone.png', null, [445, 240], 88],
+  // Logos y certificaciones
+  // Versión reducida para el menú: sin la línea de servicios, que no se lee a ese tamaño
+  ['logo-menu', 'logo-grupo-oscuro.png', { left: 60, top: 60, width: 1170, height: 532 }, [480, 320], 90],
+  ['logo-grupo', 'logo-grupo-oscuro.png', { left: 60, top: 60, width: 1938, height: 582 }, [480, 320], 90],
   ['cert-nch2728', 'cert-nch2728.png', null, [240], 90],
   ['cert-dgac', 'cert-dgac.jpg', null, [240], 90],
   ['cert-os10', 'cert-os10.png', null, [240], 90],
   ['cert-armada', 'cert-armada.png', null, [240], 90],
   ['cert-spd', 'cert-spd.jpg', null, [240], 90],
+  ['cert-sence', 'cert-sence.png', null, [240], 90],
 ];
 
 (async () => {
   for (const [nombre, archivo, crop, anchos, q] of lista) {
     const src = path.join(O, archivo);
-    let base = sharp(src);
+    let base = sharp(src).rotate();
     if (crop) base = base.extract(crop);
     const buf = await base.toBuffer();
     const meta = await sharp(buf).metadata();
@@ -76,10 +90,10 @@ const lista = [
     meta[c.img] = { w: m.width, h: m.height };
   }
   fs.writeFileSync(path.join(__dirname, 'clientes-meta.json'), JSON.stringify(meta, null, 1));
-  // Imagen para redes (Open Graph) 1200x630
-  // og.jpg se genera con fuente/og.py (texto + foto de guardias)
-  // Favicon desde el emblema
-  await sharp(path.join(O, 'logo-gsc.png')).resize(180, 180).png().toFile(path.join(D, 'icono-180.png'));
-  await sharp(path.join(O, 'logo-gsc.png')).resize(32, 32).png().toFile(path.join(D, 'icono-32.png'));
+  // og.jpg (1200x630) se genera con fuente/og.py
+  // Favicon: el símbolo circular del logo Grupo GSC
+  const simbolo = await sharp(path.join(O, 'logo-grupo-claro.png')).extract({ left: 60, top: 60, width: 582, height: 582 }).toBuffer();
+  await sharp(simbolo).resize(150, 150).extend({ top: 15, bottom: 15, left: 15, right: 15, background: '#ffffff' }).flatten({ background: '#ffffff' }).png().toFile(path.join(D, 'icono-180.png'));
+  await sharp(simbolo).resize(32, 32).png().toFile(path.join(D, 'icono-32.png'));
   console.log('imágenes listas');
 })();
