@@ -403,6 +403,8 @@ ${heroFoto(p, s.heroFoto)}
 
 
 
+${ctaServicio(s)}
+
 ${s.mosaico ? `
 <section class="sec" aria-labelledby="t-aire">
   <div class="wrap">
@@ -437,7 +439,6 @@ ${s.video ? `
   </div>
 </section>` : ''}
 
-${ctaServicio(s)}
 
 <section class="sec" aria-labelledby="t-otros">
   <div class="wrap">
