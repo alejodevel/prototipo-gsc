@@ -122,6 +122,17 @@
     ok.hidden = false;
   });
 
+  // Contador de visitas (maqueta): suma una visita por sesión del navegador sobre la base de muestra.
+  // En WordPress lo reemplaza un contador propio del tema que parte del número del sitio actual.
+  [].forEach.call(d.querySelectorAll('.visitas'), function (el) {
+    var base = +el.getAttribute('data-base') || 0, extra = 0;
+    try {
+      extra = +localStorage.getItem('gsc-visitas') || 0;
+      if (!sessionStorage.getItem('gsc-sesion')) { extra++; localStorage.setItem('gsc-visitas', extra); sessionStorage.setItem('gsc-sesion', '1'); }
+    } catch (e) {}
+    el.textContent = (base + extra).toLocaleString('es-CL');
+  });
+
   // Video bajo demanda: nunca se reproduce solo
   [].slice.call(d.querySelectorAll('.vid__frame')).forEach(function (f) {
     var v = f.querySelector('video'), b = f.querySelector('.vid__play');

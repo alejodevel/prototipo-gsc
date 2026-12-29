@@ -25,9 +25,18 @@ const ICONS = {
   pin: '<g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></g>',
   play: '<path fill="currentColor" d="M8 5v14l11-7z"/>',
   shield: '<path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
+  // Políticas, contador y servicio de eventos (V2)
+  calidad: '<g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M7 4h10l4 5-9 11L3 9z"/><path d="M3 9h18M10 4L8 9l4 11 4-11-2-5"/></g>',
+  ambiente: '<g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M12 15V9"/><path d="M12 10c0-3.3 2.4-5.5 6.5-5.5 0 4-2.4 5.5-6.5 5.5zM12 12c0-2.6-2-4.4-5.5-4.4 0 3.2 2 4.4 5.5 4.4z"/><path d="M6.5 15h11l-1.4 6H7.9z"/></g>',
+  prevencion: '<g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9.6 8h4.8l-.5 4.4a1.9 1.9 0 0 1-3.8 0zM12 14.3v2.4M10.4 16.7h3.2"/><path d="M7.5 7.5l9 9"/></g>',
+  privacidad: '<g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10"/><path d="M8.2 10.5V7.8a3.8 3.8 0 0 1 7.6 0v2.7M12 14.3v2.6"/></g>',
+  evento: '<g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4z"/><path d="M15 7v1.6M15 11.2v1.6M15 15.4V17"/><path d="M8.6 10l.8 1.6 1.7.2-1.3 1.2.4 1.7-1.6-.9-1.5.9.3-1.7-1.2-1.2 1.7-.2z"/></g>',
+  eye: '<g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>',
 };
 const sprite = () => `<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">${Object.entries(ICONS).map(([k, v]) => `<symbol id="i-${k}" viewBox="0 0 24 24">${v}</symbol>`).join('')}</svg>`;
 const ic = (n, cls = '') => `<svg class="ic ${cls}" aria-hidden="true" focusable="false"><use href="#i-${n}"/></svg>`;
+// Ícono en línea con trazo fino constante (para íconos grandes de placeholder)
+const icLine = (n) => `<svg class="ic ic--line" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICONS[n]}</svg>`;
 
 // ---------- Utilidades ----------
 const waLink = () => `https://wa.me/${S.whatsapp}?text=${encodeURIComponent(S.whatsappTexto)}`;
@@ -51,7 +60,7 @@ function header(p, opts) {
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="hd ${opts.solid ? 'is-solid' : ''}" id="hd">
   <div class="wrap hd__in">
-    <a class="hd__logo" href="${p || './'}" aria-label="Grupo GSC Chile, inicio"><img src="${p}img/logo-menu-320.webp" srcset="${p}img/logo-menu-320.webp 320w, ${p}img/logo-menu-480.webp 480w" sizes="146px" width="146" height="66" alt="Grupo GSC Chile"></a>
+    <a class="hd__logo" href="${p || './'}" aria-label="Grupo GSC Chile, inicio"><img src="${p}img/logo-menu-320.webp" srcset="${p}img/logo-menu-320.webp 320w, ${p}img/logo-menu-480.webp 480w" sizes="190px" width="186" height="84" alt="Grupo GSC Chile"></a>
     <nav class="nav" id="nav" aria-label="Principal">
       <ul class="nav__list">
         <li><a href="${p || './'}">Inicio</a></li>
@@ -159,9 +168,9 @@ const orgLD = () => ({
 // ---------- Secciones reutilizables ----------
 function serviceCards(p, excluir) {
   const lista = SV.filter((s) => s.slug !== excluir);
-  return `<ul class="rail rail--cards">${lista.map((s) => `
+  return `<ul class="rail rail--cards rail--${lista.length}">${lista.map((s) => `
     <li class="card">
-      <a class="card__media" href="${svUrl(p, s)}" tabindex="-1" aria-hidden="true">${s.card ? `<img src="${p}img/${s.card}-800.webp" srcset="${p}img/${s.card}-480.webp 480w, ${p}img/${s.card}-800.webp 800w" sizes="(max-width:760px) 78vw, (max-width:1200px) 45vw, 380px" alt="" width="800" height="500" loading="lazy" decoding="async">` : `<img class="card__emb" src="${p}img/${s.logo}-${s.logo === 'logo-drone' ? 445 : 480}.webp" alt="" width="220" height="220" loading="lazy" decoding="async">`}</a>
+      <a class="card__media" href="${svUrl(p, s)}" tabindex="-1" aria-hidden="true">${s.placeholder ? `<span class="card__ph">${icLine(s.icono)}</span>` : s.card ? `<img src="${p}img/${s.card}-800.webp" srcset="${p}img/${s.card}-480.webp 480w, ${p}img/${s.card}-800.webp 800w" sizes="(max-width:760px) 78vw, (max-width:1200px) 45vw, 380px" alt="" width="800" height="500" loading="lazy" decoding="async">` : `<img class="card__emb" src="${p}img/${s.logo}-${s.logo === 'logo-drone' ? 445 : 480}.webp" alt="" width="220" height="220" loading="lazy" decoding="async">`}</a>
       <div class="card__body">
         <p class="card__tag">${s.etiqueta}</p>
         <h3><a href="${svUrl(p, s)}">${s.nombre}</a></h3>
@@ -200,7 +209,7 @@ function ctaTrabaja(p) {
 <section class="band band--img" aria-labelledby="t-band">
   <div class="wrap band__in">
     <div class="band__media">${pic(p, 'trabaja', [800, 480], '(max-width:760px) 60vw, 220px', 'Equipo de GSC Chile en guardias, drones, anfitriones y capacitación', { w: 800, h: 800 })}</div>
-    <div class="band__txt"><h2 id="t-band">¿Quieres ser parte de GSC Chile – Seguridad Privada?</h2><p>Haz clic en el enlace para contactarte con nosotros.</p></div>
+    <div class="band__txt"><h2 id="t-band">¿Quieres ser parte de <span class="nw">GSC&nbsp;Chile&nbsp;– Seguridad&nbsp;Privada?</span></h2><p>Haz clic en el enlace para contactarte con nosotros.</p></div>
     ${POSTULAR('btn btn--ink', 'Trabaja con nosotros')}
   </div>
 </section>`;
@@ -242,13 +251,22 @@ function home() {
   <div class="hero__dots wrap" role="group" aria-label="Seleccionar imagen">${D.hero.map((_, i) => `<button type="button" aria-label="Imagen ${i + 1}" aria-current="${i === 0}"></button>`).join('')}</div>
 </section>
 
-<section class="trust" aria-label="GSC Chile en cifras">
-  <ul class="wrap trust__list">${D.confianza.map((c) => `<li><strong>${c.n}</strong><span>${c.t}</span></li>`).join('')}</ul>
+<section class="pol" id="politicas" aria-labelledby="t-pol">
+  <div class="pol__bg">${pic(p, 'terreno-stand', [1280, 800], '100vw', '', { w: 2048, h: 1365 })}</div>
+  <div class="wrap pol__in">
+    <div class="sec__head sec__head--c rv">${kick('Compromiso')}<h2 id="t-pol">Nuestras políticas fundamentales</h2></div>
+    <ul class="pol__list rv">${D.politicas.map((x) => `
+      <li><a class="pol__i" href="#" data-pendiente="${x.slug}" title="Documento pendiente">
+        <span class="pol__ic">${ic(x.ic)}</span>
+        <div class="pol__txt"><h3>${x.t}</h3>
+        <span class="pol__more">Ver política ${ic('arrow')}</span></div>
+      </a></li>`).join('')}</ul>
+  </div>
 </section>
 
 <section class="sec" id="nosotros" aria-labelledby="t-nos">
   <div class="wrap split">
-    <div class="split__media rv"><div class="frame frame--p">${pic(p, 'guardia-pareja', [800, 480], '(max-width:900px) 92vw, 440px', 'Guardias de seguridad de GSC Chile con casco, chaleco y equipo de comunicación', { w: 1365, h: 2048 })}</div></div>
+    <div class="split__media rv"><div class="frame frame--p">${pic(p, 'guardia-radio-p', [800, 480], '(max-width:900px) 92vw, 440px', 'Guardia de seguridad de GSC Chile comunicándose por radio', { w: 1140, h: 2048 })}</div></div>
     <div class="split__txt rv">
       ${kick('Grupo GSC Chile')}
       <h2 id="t-nos">Quiénes somos</h2>
@@ -258,7 +276,7 @@ function home() {
   </div>
 </section>
 
-<div class="tmarq" aria-hidden="true"><div class="tmarq__track">${[0, 1].map(() => ['Seguridad privada', 'Capacitación', 'Aerovigilancia', 'Servicios generales'].map((t) => `<span>${t}</span>`).join('')).join('')}${[0, 1].map(() => ['Seguridad privada', 'Capacitación', 'Aerovigilancia', 'Servicios generales'].map((t) => `<span>${t}</span>`).join('')).join('')}</div></div>
+<div class="tmarq" aria-hidden="true"><div class="tmarq__track">${[0, 1].map(() => ['Seguridad privada', 'Capacitación', 'Aerovigilancia', 'Servicios generales', 'Eventos'].map((t) => `<span>${t}</span>`).join('')).join('')}${[0, 1].map(() => ['Seguridad privada', 'Capacitación', 'Aerovigilancia', 'Servicios generales', 'Eventos'].map((t) => `<span>${t}</span>`).join('')).join('')}</div></div>
 
 <section class="sec sec--paper" id="servicios" aria-labelledby="t-serv">
   <div class="wrap">
@@ -336,6 +354,7 @@ function contactBlock(p, foto) {
         ${S.telefonos.map((t) => `<li>${ic('phone')}<div><small>Teléfono</small><a href="tel:${t.replace(/\s/g, '')}">${t}</a></div></li>`).join('')}
         <li>${ic('mail')}<div><small>Correo</small><a href="mailto:${S.email}">${S.email}</a></div></li>
         <li>${ic('clock')}<div><small>Horario de atención</small><span>${S.horario}</span></div></li>
+        <li class="clist__vis">${ic('eye')}<div><small>Visitas al sitio</small><span class="visitas" data-base="${S.visitasBase}">${S.visitasBase.toLocaleString('es-CL')}</span></div></li>
       </ul>
     </div>
     <div class="cpanel rv">
@@ -353,7 +372,7 @@ function contactBlock(p, foto) {
 }
 
 // ---------- Landing de servicio ----------
-// Las cuatro páginas comparten la misma estructura (pauta del cliente):
+// Las páginas de servicio comparten la misma estructura (pauta del cliente):
 // banner, sobre este servicio, puntos clave, pregunta del servicio, otros servicios y pie.
 function heroFoto(p, h) {
   const ss = (n, ws) => ws.map((w) => `${p}img/${n}-${w}.webp ${w}w`).join(', ');
@@ -361,6 +380,9 @@ function heroFoto(p, h) {
         ${h.mov ? `<source media="(max-width:760px)" srcset="${ss(h.mov, h.wm)}" sizes="100vw">` : ''}
         <img src="${p}img/${h.img}-${h.w[0]}.webp" srcset="${ss(h.img, h.w)}" sizes="100vw" alt="${esc(h.alt)}" width="${h.w[0]}" height="${Math.round(h.w[0] * (h.ratio || 2 / 3))}" style="--pos:${h.pos};--posm:${h.posm}" fetchpriority="high"></picture><div class="hero__shade"></div>`;
 }
+
+// Banner provisorio para un servicio sin fotos (se reemplaza cuando el cliente cargue el contenido)
+const heroPh = (s) => `<section class="phero phero--foto phero--ph"><div class="phero__ph" aria-hidden="true">${icLine(s.icono)}</div><div class="hero__shade"></div>`;
 
 function landing(s) {
   const p = '../../';
@@ -371,7 +393,7 @@ function landing(s) {
     ? `<div class="split__media rv"><div class="frame">${pic(p, 'equipo', [1536, 1024, 640], '(max-width:900px) 92vw, 560px', 'Equipo de anfitriones hospitalarios de GSC Chile', { w: 1536, h: 1024 })}</div></div>`
     : s.foto ? `<div class="split__media rv"><div class="frame${s.foto.portrait ? ' frame--p' : ''}">${pic(p, s.foto.img, s.foto.w, '(max-width:900px) 92vw, 460px', s.foto.alt, { w: s.foto.dim[0], h: s.foto.dim[1] })}</div></div>` : '';
   const body = () => `
-${heroFoto(p, s.heroFoto)}
+${s.placeholder ? heroPh(s) : heroFoto(p, s.heroFoto)}
   <div class="wrap phero__body">
     ${crumbs(p, rel)}
     <p class="kick kick--l"><span></span>${s.etiqueta}</p>
@@ -469,7 +491,7 @@ function servicios() {
       <ul class="chips chips--2">${pts.map((x) => `<li>${ic('check')}${x.t}</li>`).join('')}</ul>
       <div class="btns"><a class="btn btn--line btn--dk" href="${svUrl('../', s)}"><span>Conocer el servicio</span>${ic('arrow')}</a></div>
     </div>
-    <div class="split__media rv"><div class="frame">${pic(p, m.img, m.w, '(max-width:900px) 92vw, 560px', m.alt, { w: m.w[0], h: Math.round(m.w[0] * 2 / 3) })}</div></div>
+    <div class="split__media rv"><div class="frame">${s.placeholder ? `<div class="emb emb--ph">${icLine(s.icono)}</div>` : pic(p, m.img, m.w, '(max-width:900px) 92vw, 560px', m.alt, { w: m.w[0], h: Math.round(m.w[0] * 2 / 3) })}</div></div>
   </div>
 </section>`;
   }).join('\n');
@@ -477,7 +499,7 @@ function servicios() {
 ${heroFoto(p, { img: 'ascensor', w: [2048, 1280, 800], mov: 'ascensor-m', wm: [920, 600], alt: 'Anfitriona de GSC Chile orientando a una usuaria en un recinto de salud', pos: '70% 40%', posm: '50% 40%' })}
   <div class="wrap phero__body">
     ${crumbs(p, [['Inicio', '../'], ['Servicios', '']])}
-    <p class="kick kick--l"><span></span>Cuatro líneas de negocio</p>
+    <p class="kick kick--l"><span></span>Nuestras líneas de negocio</p>
     <h1>Nuestros servicios</h1>
     <p class="hero__sub hero__sub--1">Un solo respaldo empresarial para la seguridad de su operación.</p>
     <div class="btns">${WA()}</div>
@@ -494,12 +516,11 @@ ${contactBlock(p)}`;
 function contacto() {
   const p = '../';
   const body = () => `
-${heroFoto(p, { img: 'terreno-stand', mov: 'terreno-stand-m', w: [2048, 1280, 800], wm: [910, 600], alt: 'Guardias de seguridad de GSC Chile frente al stand de la empresa en un evento', pos: '60% 40%', posm: '50% 40%' })}
+${heroFoto(p, { img: 'contacto-carpa', mov: 'contacto-carpa-m', w: [1536, 1024, 640], wm: [700, 480], alt: 'Guardias de seguridad de GSC Chile frente al stand de la empresa en un evento', pos: '60% 45%', posm: '55% 45%' })}
   <div class="wrap phero__body">
     ${crumbs(p, [['Inicio', '../'], ['Contacto', '']])}
     <p class="kick kick--l"><span></span>Contacto</p>
     <h1>Contacto</h1>
-    <p class="hero__sub">Contáctenos. Atendemos de lunes a viernes.</p>
   </div>
 </section>
 ${contactBlock(p, true)}`;

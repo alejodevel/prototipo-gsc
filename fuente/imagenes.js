@@ -1,5 +1,7 @@
 // Genera las variantes WebP en docs/img desde fuente/origen (nunca amplía sobre la resolución nativa)
 // Fotos «ap-*»: material aprobado por el cliente (carpeta CORRECCIONES WEB DIC2026).
+// Fotos «ap2-*»: material de la pauta V2 (carpeta CORRECCION WEB V2). Los recortes laterales
+// de las fotos de estudio quitan los bordes negros del telón (x < 110 y x > 1250).
 const sharp = require('sharp');
 const fs = require('fs');
 const path = require('path');
@@ -28,10 +30,18 @@ const lista = [
   ['terreno-carpa-m', 'ap-terreno-carpa.png', { left: 560, top: 0, width: 1060, height: 1365 }, [900, 600], 74],
   ['terreno-stand', 'ap-terreno-stand.png', null, [2048, 1280, 800], 74],
   ['terreno-stand-m', 'ap-terreno-stand.png', { left: 900, top: 0, width: 910, height: 1365 }, [910, 600], 74],
+  // Banner de Contacto: versión retocada de la carpa (V2)
+  ['contacto-carpa', 'ap2-carpa-contacto.png', null, [1536, 1024, 640], 78],
+  ['contacto-carpa-m', 'ap2-carpa-contacto.png', { left: 700, top: 0, width: 700, height: 1024 }, [700, 480], 78],
   // Fotos de contenido
-  ['guardia-pareja', 'ap-gsc40-pareja.jpg', null, [800, 480], 78],
-  ['guardia-radio', 'ap-gsc12-radio.jpg', { left: 0, top: 60, width: 1365, height: 819 }, [800, 480], 78],
-  ['guardia-espalda', 'ap-gsc34-espalda.jpg', null, [800, 480], 78],
+  // Quiénes somos (V2): guardia con radio sobre fondo blanco, sin los bordes del telón
+  ['guardia-radio-p', 'ap2-guardia-radio.jpg', { left: 110, top: 0, width: 1140, height: 2048 }, [800, 480], 78],
+  // Recuadro de contacto: mismo guardia, encuadre 5:3 desde la gorra, sin los bordes del telón
+  ['guardia-radio', 'ap2-guardia-radio.jpg', { left: 110, top: 90, width: 1140, height: 684 }, [800, 480], 78],
+  // Guardias de seguridad, «Sobre este servicio» (V2): control de bolsos en un evento
+  ['guardia-control', 'ap2-control-bolsos.png', null, [1024, 640], 78],
+  // Aerovigilancia, mosaico (V2): feria nocturna en lugar del barrio con avenida
+  ['dron-feria', 'ap-dron-noche.png', null, [1536, 1024, 640], 74],
   ['eq-vuelo-solar', 'ap-eq-vuelo-solar.jpg', null, [1280, 1024, 640], 78],
   ['equipo', 'foto-equipo.png', null, [1536, 1024, 640], 76],
   ['totem', 'foto-totem.png', null, [1535, 1024, 640], 76],
@@ -50,7 +60,8 @@ const lista = [
   ['eq-vuelo', 'ap-eq-vuelo.webp', null, [1024, 640], 80],
   ['video-poster', 'video-poster.jpg', null, [848, 480], 80],
   // Tarjetas de servicio
-  ['card-guardias', 'ap-gsc40-pareja.jpg', { left: 0, top: 150, width: 1365, height: 853 }, [800, 480], 76],
+  // Tarjeta de Guardias (V2): guardia de espalda; encuadre 16:10 del casco al texto del chaleco
+  ['card-guardias', 'ap2-guardia-espalda.jpg', { left: 110, top: 300, width: 1140, height: 712 }, [800, 480], 76],
   ['card-capacitacion', 'ap-banner-capacitacion.png', { left: 300, top: 0, width: 1312, height: 820 }, [800, 480], 76],
   ['card-anfitriones', 'foto-orientacion.png', { left: 0, top: 0, width: 1536, height: 960 }, [800, 480], 76],
   ['card-drones', 'eq-m4-vuelo.jpg', { left: 0, top: 90, width: 1024, height: 640 }, [800, 480], 78],

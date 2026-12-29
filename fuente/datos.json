@@ -17,7 +17,8 @@
     "instagram": "https://www.instagram.com/gsc_chile_seguridad_privada/",
     "estudio": "https://volantincreativo.com",
     "postular": "https://gscchile.vitrac.cl/postular/aHmC7V4xGuK11LKh1v5pQ_NeAAgjpaDU",
-    "mision": "Somos una empresa comprometida con la innovación y la excelencia en Seguridad Privada, que integra tecnología, capital humano especializado y soluciones personalizadas, promoviendo el bienestar de nuestros trabajadores y brindando servicios de calidad, confianza y eficiencia a nuestros clientes."
+    "mision": "Somos una empresa comprometida con la innovación y la excelencia en Seguridad Privada, que integra tecnología, capital humano especializado y soluciones personalizadas, promoviendo el bienestar de nuestros trabajadores y brindando servicios de calidad, confianza y eficiencia a nuestros clientes.",
+    "visitasBase": 48213
   },
   "hero": [
     {
@@ -150,17 +151,16 @@
         "posm": "50% 40%"
       },
       "foto": {
-        "img": "guardia-espalda",
+        "img": "guardia-control",
         "w": [
-          800,
-          480
+          1024,
+          640
         ],
-        "alt": "Guardia de seguridad de GSC Chile comunicándose por radio",
+        "alt": "Guardias de seguridad de GSC Chile revisando el bolso de un asistente en el control de acceso de un evento",
         "dim": [
-          1365,
-          2048
-        ],
-        "portrait": true
+          1536,
+          1024
+        ]
       },
       "pregunta": "¿Necesita guardias de seguridad?",
       "media": {
@@ -392,8 +392,8 @@
           "k": "a"
         },
         {
-          "img": "dron-ciudad",
-          "alt": "Vista aérea de un barrio residencial y una avenida captada con dron",
+          "img": "dron-feria",
+          "alt": "Vista aérea nocturna de una feria masiva captada con dron",
           "dim": [
             1536,
             1152
@@ -513,6 +513,41 @@
         "poster": "video-poster",
         "dur": "PT1M3S"
       }
+    },
+    {
+      "slug": "eventos",
+      "nombre": "Eventos",
+      "etiqueta": "Eventos",
+      "placeholder": true,
+      "icono": "evento",
+      "resumen": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet.",
+      "titulo": "Eventos | GSC Chile",
+      "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Texto provisorio del servicio de eventos.",
+      "bajada": "Lorem ipsum dolor sit amet, consectetur adipiscing.",
+      "parrafos": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet. Sed posuere consectetur est at lobortis, donec ullamcorper nulla non metus auctor fringilla.",
+        "Maecenas faucibus mollis interdum. Vestibulum id ligula porta felis euismod semper, cras mattis consectetur purus sit amet fermentum. Aenean lacinia bibendum nulla sed consectetur.",
+        "Nullam quis risus eget urna mollis ornare vel eu leo. Curabitur blandit tempus porttitor, etiam porta sem malesuada magna mollis euismod."
+      ],
+      "puntos": [
+        {
+          "t": "Lorem ipsum dolor",
+          "d": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus."
+        },
+        {
+          "t": "Consectetur adipiscing",
+          "d": "Maecenas faucibus mollis interdum. Vestibulum id ligula porta felis euismod semper."
+        },
+        {
+          "t": "Integer posuere",
+          "d": "Cras mattis consectetur purus sit amet fermentum. Aenean lacinia bibendum nulla sed consectetur."
+        },
+        {
+          "t": "Vestibulum id ligula",
+          "d": "Nullam quis risus eget urna mollis ornare vel eu leo. Curabitur blandit tempus porttitor."
+        }
+      ],
+      "pregunta": "¿Necesita seguridad para su evento?"
     }
   ],
   "certificaciones": [
@@ -626,6 +661,28 @@
       "n": "Pharmaq Analytiq",
       "img": "cliente-pharmaq",
       "f": "cliente-pharmaq.png"
+    }
+  ],
+  "politicas": [
+    {
+      "t": "Política de Calidad",
+      "ic": "calidad",
+      "slug": "politica-de-calidad"
+    },
+    {
+      "t": "Política Medioambiental",
+      "ic": "ambiente",
+      "slug": "politica-medioambiental"
+    },
+    {
+      "t": "Política de Prevención del Consumo de Alcohol y Drogas",
+      "ic": "prevencion",
+      "slug": "politica-alcohol-y-drogas"
+    },
+    {
+      "t": "Política de Privacidad",
+      "ic": "privacidad",
+      "slug": "politica-de-privacidad"
     }
   ]
 }
