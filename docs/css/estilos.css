@@ -661,3 +661,16 @@ h2,h3{text-wrap:balance}
   .pol h3{font-size:.66rem;letter-spacing:.04em;line-height:1.3}
   .pol__txt{align-items:center}
 }
+
+/* Hero del inicio: marca en grande antes de «Somos líderes…» (diapositiva 1 de la V2) */
+.hero__body--c h1.hero__brand{max-width:none;font-size:clamp(2.1rem,4.3vw,3.9rem);letter-spacing:.03em;line-height:1.05;margin-bottom:.55rem}
+.hero__lead{margin:0 0 1.1rem;font-size:clamp(1.05rem,1.75vw,1.55rem);font-weight:400;text-transform:uppercase;letter-spacing:.06em;line-height:1.25;color:rgba(255,255,255,.94);text-align:center;text-wrap:balance}
+@media (min-width:761px){.hero__brand{white-space:nowrap}}
+@media (max-width:760px){
+  .hero__brand>span{display:block}
+  .hero__brand .hero__dash{display:none}
+  .hero__body--c h1.hero__brand{font-size:clamp(1.9rem,9vw,2.5rem)}
+  .hero__lead{font-size:1rem;margin-bottom:.9rem}
+}
+/* Etiqueta «Seguridad e innovación» entre la marca y «Somos líderes…» */
+.hero__brand+.kick{margin:.2rem 0 .7rem}

@@ -61,6 +61,10 @@
   // Titulares palabra por palabra (el texto sigue en el HTML)
   if (!reduceM) {
     [].forEach.call(d.querySelectorAll('.hero h1, .phero h1'), function (h) {
+      if (h.children.length) { // título con partes propias: se anima cada parte
+        [].forEach.call(h.children, function (c, i) { c.classList.add('w'); c.style.setProperty('--i', i * 2); });
+        return;
+      }
       var words = h.textContent.trim().split(/\s+/);
       h.setAttribute('aria-label', h.textContent.trim());
       h.innerHTML = words.map(function (w, i) { return '<span class="w" aria-hidden="true" style="--i:' + i + '">' + w + '</span>'; }).join(' ');

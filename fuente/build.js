@@ -243,8 +243,9 @@ function home() {
   <div class="hero__slides">${slides}</div>
   <div class="hero__shade"></div>
   <div class="wrap hero__body hero__body--c">
+    <h1 class="hero__brand"><span>GSC Chile</span> <span class="hero__dash">–</span> <span>Seguridad Privada</span></h1>
     <p class="kick kick--l"><span></span>Seguridad e innovación<span></span></p>
-    <h1>Somos líderes en recursos para la seguridad privada</h1>
+    <p class="hero__lead">Somos líderes en recursos para la seguridad privada</p>
     <p class="hero__sub">${S.mision}</p>
     <div class="btns">${WA()}<a class="btn btn--ghost" href="#servicios"><span>Ver servicios</span>${ic('arrow')}</a></div>
   </div>
