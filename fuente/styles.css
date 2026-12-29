@@ -674,3 +674,10 @@ h2,h3{text-wrap:balance}
 }
 /* Etiqueta «Seguridad e innovación» entre la marca y «Somos líderes…» */
 .hero__brand+.kick{margin:.2rem 0 .7rem}
+/* Marca más grande y centrada en el espacio libre entre el menú y «Seguridad e innovación», como en la diapositiva 1 */
+.home .hero{height:auto;max-height:none;min-height:max(560px,min(100svh,980px))}
+.home .hero__body--c{align-self:stretch}
+.home .hero__body--c>.kick{margin-top:0}
+.hero__body--c h1.hero__brand{margin:auto 0;padding-block:1.2rem;font-size:clamp(2.1rem,5.3vw,5.8rem);letter-spacing:.02em;line-height:1;text-shadow:0 2px 28px rgba(var(--ink-rgb),.65)}
+.home .hero__shade{background:linear-gradient(180deg,rgba(var(--ink-rgb),.6) 0,rgba(var(--ink-rgb),.38) 45%,transparent 75%),radial-gradient(ellipse 75% 70% at 50% 62%,rgba(var(--ink-rgb),.82) 0%,rgba(var(--ink-rgb),.55) 55%,rgba(var(--ink-rgb),.3) 100%),linear-gradient(0deg,rgba(var(--ink-rgb),.7) 0%,transparent 40%)}
+@media (max-width:760px){.hero__body--c h1.hero__brand{font-size:clamp(1.9rem,10vw,4rem);line-height:1.08}}
